@@ -390,7 +390,7 @@ footer{padding-top:34px}
 <body class="wait">
 <header><div class="w hb">
   <a class="logo" href="#accueil"><svg viewBox="0 0 24 24"><path d="M7 4v15h11"/><circle cx="17" cy="6" r="1.5"/></svg>Lumo</a>
-  <nav class="nv" id="nv"><a href="#accueil" data-v="accueil">Accueil</a><a href="#analyse" data-v="analyse">Analyses</a><a href="#cours" data-v="cours">Cours</a><a href="#outils" data-v="outils">Outils</a><a href="#profil" data-v="profil">Profil</a></nav>
+  <nav class="nv" id="nv"><a href="#accueil" data-v="accueil">Accueil</a><a href="#analyse" data-v="analyse">Analyses</a><a href="#outils" data-v="outils">Outils</a><a href="#profil" data-v="profil">Profil</a></nav>
   <div class="hr"><button class="ib" id="th" type="button" aria-label="Thème">◐</button><a class="btn p" id="authBtn" href="#connexion">Commencer</a></div>
 </div></header>
 <div class="tk"><div id="tkr"></div></div>
@@ -401,7 +401,7 @@ footer{padding-top:34px}
     <span class="bdg"><i></i>Bêta · données crypto en direct via Binance</span>
     <h1>Analysez le marché crypto avec <em>plus de méthode</em>.</h1>
     <p class="lead">Suivez les principales cryptomonnaies, étudiez les graphiques et préparez vos décisions avec des outils clairs. Les données de marché proviennent de Binance.</p>
-    <div class="cta"><a class="btn p" href="#analyse">Lancer une analyse →</a><a class="btn" href="#cours">Voir les mini-cours</a></div>
+    <div class="cta"><a class="btn p" href="#analyse">Lancer une analyse →</a></div>
     <div class="term">
       <div class="tb"><i></i><i></i><i></i><span class="mono" id="hl">BTC · 5m · chargement des données Binance</span><b class="mono" id="hp"></b></div>
       <canvas id="hc"></canvas>
@@ -626,12 +626,7 @@ footer{padding-top:34px}
   </div>
 </div></section>
 
-<section class="v" id="v-cours"><div class="w pg">
-  <h1>Mini-cours pour débutants</h1><p style="color:var(--mu);margin:0">8 leçons courtes pour bien démarrer. Chaque leçon se valide avec une petite question.</p>
-  <div class="cd" style="padding:14px 16px;margin-top:16px"><div style="display:flex;justify-content:space-between;font-size:13px;color:var(--mu)"><span id="cpT">0/8 leçons</span><span id="cpH"></span></div><div class="pb"><i id="cpB"></i></div></div>
-  <div id="cL"></div>
-  <p style="font-size:12px;color:var(--mu);margin-top:16px">Contenu éducatif. Ce n’est pas un conseil en investissement et il ne garantit aucun gain.</p>
-</div></section>
+
 
 <section class="v" id="v-scanner"><div class="w pg">
   <h1>Scanner d’arnaques</h1><p style="color:var(--mu);margin:0">Trois façons de vérifier une offre, un groupe ou une crypto avant d’y mettre de l’argent. Ces outils signalent des risques : ils ne garantissent rien.</p>
@@ -760,7 +755,7 @@ footer{padding-top:34px}
 <div class="toast" id="toast" role="status"></div>
 <nav class="tab" id="tab">
   <a href="#accueil" data-v="accueil"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4z"/></svg>Accueil</a>
-  <a href="#cours" data-v="cours"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2zM4 19a2 2 0 012-2h13"/></svg>Cours</a>
+  
   <a href="#analyse" data-v="analyse" class="mid"><i><svg viewBox="0 0 24 24"><path d="M4 18l5-6 4 3 7-9M16 6h4v4"/></svg></i>Analyses</a>
   <a href="#plus" data-v="plus"><svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>Plus</a>
   <a href="#profil" data-v="profil"><svg viewBox="0 0 24 24"><path d="M12 4a4 4 0 100 8 4 4 0 000-8zM4 21c1-4 4-6 8-6s7 2 8 6"/></svg>Profil</a>
@@ -769,7 +764,7 @@ footer{padding-top:34px}
 <script>
 function $(i){return document.getElementById(i)}
 function css(v){return getComputedStyle(document.documentElement).getPropertyValue(v).trim()}
-var TF=["1m","5m","15m","30m","1h","4h","1j"],tf="1h",V=["accueil","analyse","connexion","conditions","confidentialite","favoris","plus","cours","marches","scanner","glossaire","profil","graphique","actualites","fil","outils"],PLUSV=["plus","outils","favoris","marches","scanner","glossaire","actualites","fil"];
+var TF=["1m","5m","15m","30m","1h","4h","1j"],tf="1h",V=["accueil","analyse","connexion","conditions","confidentialite","favoris","plus","marches","scanner","glossaire","profil","graphique","actualites","fil","outils"],PLUSV=["plus","outils","favoris","marches","scanner","glossaire","actualites","fil"];
 function fmt(a,v){var d=a==="USD/JPY"?2:(a.indexOf("/")>0&&a!=="XAU/USD"?4:(v<0.0001?8:v<0.01?6:v<1?5:(v<10000?2:0)));return Number(v).toFixed(d)}
 var LD=null;function draw(cv,c,lines,a){if(cv.id==="ac")LD=[c,lines,a];
   var off=cv.getAttribute("data-off"),d=off?2:(window.devicePixelRatio||1),w=off?480:cv.clientWidth,h=off?260:cv.clientHeight;if(!w)return;cv.width=w*d;cv.height=h*d;var x=cv.getContext("2d");x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,w,h);
@@ -969,7 +964,7 @@ $('obAsset').onchange=function(){loadOrderBook();startOrderBookStream()};$('obRe
 function route(){var h=location.hash.replace("#",""),jump=null;if(h.indexOf("outils-")===0){jump=h;h="outils"}if(V.indexOf(h)<0)h="accueil";
   V.forEach(function(v){$("v-"+v).classList.toggle("on",v===h)});document.body.classList.toggle("authpage",h==="connexion");
   document.querySelectorAll("[data-v]").forEach(function(a){a.classList.toggle("on",a.dataset.v===h||(a.dataset.v==="plus"&&PLUSV.indexOf(h)>=0)||(a.dataset.v==="analyse"&&h==="graphique"))});
-  $("v-dash").classList.remove("on");window.scrollTo(0,0);if(jump&&$(jump)){ $(jump).scrollIntoView({behavior:"smooth",block:"start"}); }if(h==="analyse")hbOpen();if(h==="graphique")render();if(h==="outils"){loadMarketScanner();loadProTools();}else if(OB_SOCKET){try{OB_SOCKET.close()}catch(e){}}if(h==="accueil")hdraw();if(h==="favoris")favRender();if(h==="marches")mzRender();if(h==="profil")pfRender();if(h==="cours")cRender();if(h==="scanner")scInit();if(h==="glossaire")glRender();if(h==="actualites")nwOpen();if(h==="fil")filOpen();else filStop();homeSwap()}
+  $("v-dash").classList.remove("on");window.scrollTo(0,0);if(jump&&$(jump)){ $(jump).scrollIntoView({behavior:"smooth",block:"start"}); }if(h==="analyse")hbOpen();if(h==="graphique")render();if(h==="outils"){loadMarketScanner();loadProTools();}else if(OB_SOCKET){try{OB_SOCKET.close()}catch(e){}}if(h==="accueil")hdraw();if(h==="favoris")favRender();if(h==="marches")mzRender();if(h==="profil")pfRender();if(h==="scanner")scInit();if(h==="glossaire")glRender();if(h==="actualites")nwOpen();if(h==="fil")filOpen();else filStop();homeSwap()}
 window.addEventListener("hashchange",route);
 window.addEventListener("resize",function(){if($("v-graphique").classList.contains("on"))drawSMC();else if($("v-accueil").classList.contains("on"))hdraw()});
 $("th").onclick=function(){var r=document.documentElement,dk=css("--bg")==="#08090b";r.setAttribute("data-theme",dk?"light":"dark");route()};
@@ -1018,32 +1013,6 @@ function ntCheck(){if(!NOTIF.on)return;var L=ntTargets();if(!L.length)return;
 function ntStart(){clearInterval(NT.timer);NT.base={};if(NOTIF.on){ntCheck();NT.timer=setInterval(ntCheck,30000)}ntStatus()}
 function ntStatus(){var e=$("ntM");if(!e||!$("v-profil").classList.contains("on"))return;var L=ntTargets();
   e.textContent=!NOTIF.on?"Désactivées.":(!L.length?"Ajoutez des cryptos en favoris (☆) pour les surveiller.":"Surveillance active : "+L.join(", ")+". Vous êtes prévenu à chaque variation d’environ "+NOTIF.seuil+" % (depuis le prix de départ ou la dernière notification)."+(NT.last?" Dernière vérification : "+NT.last.toLocaleTimeString("fr-FR")+".":""))+("Notification" in window&&Notification.permission==="denied"?" Les notifications du navigateur sont bloquées : vous verrez les messages dans Lumo.":"")}
-/* ===== Mini-cours ===== */
-var COURS=[];
-var LES=[
-{id:1,t:"Spot et forex : c’est quoi ?",c:["Trader, c’est acheter et vendre un actif en espérant profiter des variations de son prix. Mais le prix peut aussi baisser : on peut gagner, et on peut perdre.","Au comptant (spot) en crypto, vous achetez la crypto elle-même (BTC, ETH…) au prix du moment. Sur le forex, vous échangez des devises par paires, comme EUR/USD : le prix dit combien de dollars vaut un euro.","Lumo ne détient jamais votre argent et n’exécute aucun ordre pour vous."],q:{q:"Dans la paire EUR/USD, que mesure le prix ?",o:["La valeur d’un euro exprimée en dollars","La valeur d’un dollar exprimée en euros","Le prix de l’or"],r:0,e:"Le prix de EUR/USD est le nombre de dollars pour un euro."}},
-{id:2,t:"Lire une bougie japonaise",c:["Chaque bougie résume une période (1 minute, 1 heure, 1 jour…) avec quatre prix : l’ouverture, le plus haut, le plus bas et la clôture.","Le corps va de l’ouverture à la clôture. Les mèches montrent les extrêmes atteints. Une bougie verte clôture au-dessus de son ouverture (hausse), une rouge clôture en dessous (baisse). Une longue mèche indique que le prix a été repoussé."],svg:'<svg viewBox="0 0 270 96" style="max-width:300px;width:100%;margin-top:8px"><line x1="40" x2="40" y1="8" y2="86" stroke="var(--up)" stroke-width="2"/><rect x="29" y="28" width="22" height="36" fill="var(--up)"/><g font-size="10" fill="var(--mu)"><text x="60" y="12">Plus haut</text><text x="60" y="34">Clôture</text><text x="60" y="68">Ouverture</text><text x="60" y="88">Plus bas</text></g><line x1="220" x2="220" y1="8" y2="86" stroke="var(--dn)" stroke-width="2"/><rect x="209" y="28" width="22" height="36" fill="var(--dn)"/><text x="196" y="94" font-size="10" fill="var(--mu)">Bougie de baisse</text></svg>',q:{q:"Une bougie verte signifie que…",o:["La clôture est supérieure à l’ouverture","La clôture est inférieure à l’ouverture","Le marché est fermé"],r:0,e:"Verte : le prix a fini plus haut qu’il n’a commencé."}},
-{id:3,t:"Les timeframes",c:["La timeframe est la durée d’une bougie : 1m, 5m et 15m pour le très court terme, 1h et 4h pour le moyen terme, 1j pour la vue d’ensemble.","Les petites timeframes bougent vite et produisent beaucoup de bruit : elles sont plus risquées pour un débutant. Une bonne habitude est de regarder d’abord une grande timeframe pour voir la tendance, puis d’affiner."],q:{q:"Pour voir la tendance générale, on commence par…",o:["Une grande timeframe (4h ou 1j)","La timeframe 1 minute","Peu importe"],r:0,e:"La grande timeframe donne le contexte, la petite sert à affiner."}},
-{id:4,t:"Support et résistance",c:["Un support est une zone où le prix a souvent rebondi vers le haut. Une résistance est une zone où il a souvent buté en montant.","Ce ne sont pas des murs : ils finissent parfois par céder. Plus un niveau a été testé, plus il est surveillé par les traders."],q:{q:"Une résistance est…",o:["Une zone où le prix a souvent eu du mal à monter","Une zone où le prix rebondit toujours","Un indicateur de volume"],r:0,e:"C’est un plafond où le prix a souvent été repoussé."}},
-{id:5,t:"Entrée, stop loss et objectifs",c:["L’entrée est le prix où vous prenez position. Le stop loss est le prix où vous acceptez de sortir en perte pour limiter les dégâts. Les objectifs (TP) sont les niveaux où vous sécurisez des gains.","Cherchez un rapport risque/gain favorable, par exemple risquer 1 pour viser 2. Le stop loss se décide avant d’entrer, jamais après. Aucun plan ne garantit un résultat."],q:{q:"Quand faut-il décider de son stop loss ?",o:["Avant d’entrer dans le trade","Quand le prix va dans le mauvais sens","Jamais"],r:0,e:"Décidé à froid avant l’entrée, il évite les choix pris sous le stress."}},
-{id:6,t:"Gérer son risque",c:["Une règle courante est de ne pas risquer plus de 1 à 2 % de son capital sur un seul trade. Avec 500 $ et 1 % de risque, la perte maximale prévue est de 5 $.","La taille de la position se déduit du risque et de la distance au stop loss. N’investissez jamais l’argent dont vous avez besoin pour vivre. Formule : taille de position = montant risqué ÷ distance jusqu’au stop loss."],q:{q:"Avec 1 000 $ de capital et un risque de 1 %, la perte maximale par trade est de…",o:["10 $","100 $","1 $"],r:0,e:"1 % de 1 000 $ = 10 $."}},
-{id:7,t:"Reconnaître les arnaques",c:["Alerte rouge : des gains garantis ou « x2 en 24 h », quelqu’un qui vous demande d’envoyer de l’argent pour « le trader à votre place », des signaux payants qui promettent de ne jamais perdre, la pression pour décider vite, ou une demande de votre mot de passe ou de votre phrase secrète.","Personne de sérieux ne garantit des gains. Ne partagez jamais vos clés, votre mot de passe ni votre phrase de récupération."],q:{q:"Quelqu’un promet « x2 en 24 h garanti ». Que faire ?",o:["Se méfier : c’est un signe classique d’arnaque","Envoyer un petit montant pour tester","Investir vite avant que ce soit fini"],r:0,e:"Une promesse de gain garanti est le premier signal d’arnaque."}},
-{id:8,t:"P2P et sécurité",c:["Le P2P permet d’acheter ou de vendre de la crypto directement avec d’autres personnes, par exemple avec du mobile money. Restez dans l’application : la crypto est bloquée en garantie (escrow) jusqu’à la confirmation.","Libérez la crypto seulement quand vous voyez l’argent arriver sur votre compte, pas sur une simple capture d’écran. Méfiez-vous des paiements faits par un tiers et des demandes de continuer la discussion hors de la plateforme."],q:{q:"Quand libérer la crypto dans un échange P2P ?",o:["Seulement après avoir vérifié que l’argent est arrivé sur mon compte","Dès que l’acheteur envoie une capture d’écran","Avant le paiement, pour le rassurer"],r:0,e:"Vérifiez toujours l’argent reçu sur votre compte avant de libérer."}}];
-function cSave(){if(window.LUMO)LUMO.save({cours:COURS})}
-function cProg(){var n=COURS.length;$("cpT").textContent=n+"/"+LES.length+" leçons";$("cpB").style.width=(n/LES.length*100)+"%";$("cpH").textContent=n===LES.length?"Bravo, vous avez terminé !":""}
-function cRender(){var box=$("cL");box.innerHTML="";
-  LES.forEach(function(L,i){var d=document.createElement("details");d.className="cd les";
-    d.innerHTML='<summary><span class="ln">'+(i+1)+'</span><b>'+L.t+'</b><span class="lk">'+(COURS.indexOf(L.id)>=0?"✓":"")+'</span></summary><div class="lc">'+L.c.map(function(p){return"<p>"+p+"</p>"}).join("")+(L.svg||"")+'<div class="qz"><b>Question</b><div>'+L.q.q+'</div><div class="qo"></div><div class="qf"></div></div></div>';
-    var qo=d.querySelector(".qo");
-    L.q.o.forEach(function(o,k){var b=document.createElement("button");b.type="button";b.className="btn";b.textContent=o;
-      b.onclick=function(){var f=d.querySelector(".qf");
-        if(k===L.q.r){f.innerHTML='<span style="color:var(--up);font-weight:700">Bonne réponse !</span> '+L.q.e;
-          if(COURS.indexOf(L.id)<0){COURS.push(L.id);d.querySelector(".lk").textContent="✓";cProg();cSave()}}
-        else f.innerHTML='<span style="color:var(--dn);font-weight:700">Pas tout à fait.</span> Relisez la leçon et réessayez.'};
-      qo.appendChild(b)});
-    box.appendChild(d)});
-  cProg()}
-
 /* ===== Scanner d'arnaques ===== */
 var SC_R=[
 [/garanti|sans risque|aucun risque|risk[- ]?free|guaranteed/i,3,"Promet des gains garantis ou sans risque : c’est impossible sur les marchés."],
@@ -1104,7 +1073,7 @@ function pfRender(){var b=$("pfB"),p=window.LUMO&&LUMO.profile();
   +row("Connexion",google?"Google":"E-mail et mot de passe")
   +row("Formule",PLAN==="gratuit"?"Essai gratuit":"Abonnement "+esc(PLAN))
   +row("Analyses aujourd’hui",usage)
-  +row("Favoris",FAV.length)+row("Notifications",NOTIF.on?"Activées ("+NOTIF.seuil+" %)":"Désactivées")+row("Mini-cours terminés",COURS.length+" / "+LES.length)
+  +row("Favoris",FAV.length)+row("Notifications",NOTIF.on?"Activées ("+NOTIF.seuil+" %)":"Désactivées")
   +row("Compte créé le",d(p.created))+row("Dernière connexion",d(p.last))+'</div>'
   +'<div class="cd" style="margin-top:14px;padding:16px"><div style="font-weight:700;margin-bottom:4px">Abonnement</div><div style="font-size:13px;color:var(--mu);margin-bottom:12px">Formule actuelle : <b style="color:var(--tx)">'+(PLAN==="gratuit"?"Essai gratuit (2 analyses par jour)":esc(PLAN))+'</b>. Tarifs indicatifs, selon le pays.</div><div class="pl" style="margin-top:0">'
   +'<div class="pc"><h3>Semaine</h3><div class="pr mono">1 000 <small>F CFA</small></div><ul><li>Toutes les timeframes</li><li>Analyses illimitées</li></ul><button class="btn" type="button" data-pay>Choisir</button></div>'
@@ -1216,9 +1185,7 @@ var DS_R={
    return'<div class="mvt">Hausses</div>'+L.slice(0,3).map(row).join("")+'<div class="mvt" style="margin-top:12px">Baisses</div>'+L.slice(-3).reverse().map(row).join("")},
  sent:function(){if(!DS.fg)return"";return'<div class="fgn mono">'+DS.fg.v+'</div><div style="font-weight:700">'+DS.fg.l+'</div><div class="fgb"><i style="left:'+DS.fg.v+'%"></i></div><div class="fgl"><span>Peur extrême</span><span>Avidité extrême</span></div>'},
  sess:function(){var now=new Date();return'<div class="ss">'+MZ.map(function(s){var o=mzOpen(s,now),nx=mzNext(s,now);return'<a href="#marches" class="sc"><b>'+s.n+'</b><span class="tag '+(o?"up":"dn")+'">'+(o?"Ouvert":"Fermé")+'</span><small>'+(nx?(o?"ferme dans ":"ouvre dans ")+dur(nx.ms):"")+'</small></a>'}).join("")+'</div>'},
- act:function(){var nx=LES.filter(function(l){return COURS.indexOf(l.id)<0})[0];
-   return'<div class="ac3"><a href="#profil"><small>Analyses du jour</small><b class="mono">'+(PLAN!=="gratuit"?"Illimitées":(USE?USE.c.length:0)+" / "+FREE)+'</b></a><a href="#cours"><small>Mini-cours</small><b class="mono">'+COURS.length+" / "+LES.length+'</b></a><a href="#profil"><small>Notifications</small><b class="mono">'+(NOTIF.on?NOTIF.seuil+" %":"Off")+'</b></a></div>'
-   +(nx?'<a class="btn" href="#cours" style="margin-top:12px;display:inline-flex">Continuer : '+esc(nx.t)+' →</a>':'<div class="nt" style="padding:12px 0 0;border:0">Bravo, tous les cours sont terminés.</div>')}};
+ act:function(){return '<div class="ac3"><a href="#profil"><small>Analyses du jour</small><b class="mono">'+(PLAN!=="gratuit"?"Illimitées":(USE?USE.c.length:0)+" / "+FREE)+'</b></a><a href="#profil"><small>Notifications</small><b class="mono">'+(NOTIF.on?NOTIF.seuil+" %":"Off")+'</b></a></div>'}};
 function dsRender(){var B=$("dsB");if(!B)return;
   $("dsHi").textContent=(new Date().getHours()<18?"Bonjour":"Bonsoir")+(dsUser()?", "+dsUser():"");
   $("dsDt").textContent=new Date().toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"});
@@ -1336,7 +1303,7 @@ var FAV=[];
 function usd(v){return v.toLocaleString("fr-FR",{maximumFractionDigits:2})+" $"}
 function pc(v){return(v>=0?"+":"−")+Math.abs(v).toFixed(2).replace(".",",")+" %"}
 function col(v){return"var(--"+(v>=0?"up":"dn")+")"}
-window.onLumoUser=function(d){if(!d)filStop();var D=(d&&d.dash)||{};if(D.order){DS.order=D.order.filter(function(k){return DS_NAMES[k]}).concat(Object.keys(DS_NAMES).filter(function(k){return D.order.indexOf(k)<0}))}DS.hide=D.hide||[];[["brief","pulse"],["news","brief"]].forEach(function(p){if(D.order&&D.order.indexOf(p[0])<0){var i=DS.order.indexOf(p[0]);if(i>=0){DS.order.splice(i,1);DS.order.splice(DS.order.indexOf(p[1])+1,0,p[0])}}});if(D.m)DS.m=D.m==="forex"?"forex":"spot";FAV=d&&Array.isArray(d.favoris)?d.favoris.filter(function(a){return typeof a==="string"}).slice(0,100):[];NOTIF=Object.assign({on:false,seuil:1,cible:"favoris"},(d&&d.notif)||{});ntStart();COURS=d&&Array.isArray(d.cours)?d.cours.filter(function(a){return LES.some(function(l){return l.id===a})}):[];PLAN="gratuit";USE=d&&d.usage&&Array.isArray(d.usage.c)?{d:String(d.usage.d||""),c:d.usage.c.filter(function(a){return typeof a==="string"}).slice(0,FREE)}:{d:today(),c:[]};if(USE&&USE.d!==today())USE={d:today(),c:[]};qtUpdate();favBtn();var h=location.hash.replace("#","");if(h==="graphique")render();if(h==="analyse")hbRender();if(h==="favoris")favRender();if(h==="cours")cRender();if(h==="profil")pfRender();homeSwap()};
+window.onLumoUser=function(d){if(!d)filStop();var D=(d&&d.dash)||{};if(D.order){DS.order=D.order.filter(function(k){return DS_NAMES[k]}).concat(Object.keys(DS_NAMES).filter(function(k){return D.order.indexOf(k)<0}))}DS.hide=D.hide||[];[["brief","pulse"],["news","brief"]].forEach(function(p){if(D.order&&D.order.indexOf(p[0])<0){var i=DS.order.indexOf(p[0]);if(i>=0){DS.order.splice(i,1);DS.order.splice(DS.order.indexOf(p[1])+1,0,p[0])}}});if(D.m)DS.m=D.m==="forex"?"forex":"spot";FAV=d&&Array.isArray(d.favoris)?d.favoris.filter(function(a){return typeof a==="string"}).slice(0,100):[];NOTIF=Object.assign({on:false,seuil:1,cible:"favoris"},(d&&d.notif)||{});ntStart();PLAN="gratuit";USE=d&&d.usage&&Array.isArray(d.usage.c)?{d:String(d.usage.d||""),c:d.usage.c.filter(function(a){return typeof a==="string"}).slice(0,FREE)}:{d:today(),c:[]};if(USE&&USE.d!==today())USE={d:today(),c:[]};qtUpdate();favBtn();var h=location.hash.replace("#","");if(h==="graphique")render();if(h==="analyse")hbRender();if(h==="favoris")favRender();if(h==="profil")pfRender();homeSwap()};
 function favBtn(){var a=$("as").value,on=FAV.indexOf(a)>=0;$("fv").textContent=on?"★ Retirer des favoris":"☆ Ajouter aux favoris";$("fs").textContent=on?"★":"☆";$("fs").style.color=on?"#f5b301":""}
 function favToggle(a){var i=FAV.indexOf(a);if(i>=0)FAV.splice(i,1);else FAV.push(a);favBtn();if(window.LUMO)LUMO.save({favoris:FAV}).then(function(ok){if(!ok)toast("Favori non enregistré : vérifiez la connexion.")});return i<0}
 $("fv").onclick=$("fs").onclick=function(){var a=$("as").value,add=favToggle(a);say("ts",add?a+" ajouté aux favoris.":a+" retiré des favoris.")};
