@@ -287,6 +287,104 @@ textarea{display:block}
 
 .progrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}.probox{padding:15px}.probox h3{margin:0 0 10px}.prorow{display:grid;grid-template-columns:1fr auto;gap:8px;padding:9px 0;border-bottom:1px solid var(--bd);align-items:center}.prorow:last-child{border:0}.heat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.heat a{padding:10px;border:1px solid var(--bd);border-radius:10px;background:var(--sf);display:grid;gap:3px}.heat b{font-size:13px}.heat strong{font-size:16px}.tagok{color:var(--up)}.tagbad{color:var(--dn)}.proform{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.proform button{grid-column:1/-1}.prohint{font-size:12px;color:var(--mu);margin:8px 0 0}.depthbar{height:7px;border-radius:8px;background:var(--s2);overflow:hidden}.depthbar i{display:block;height:100%;background:var(--up)}.depthbar.sell i{background:var(--dn)}@media(max-width:650px){.progrid{grid-template-columns:1fr}.heat{grid-template-columns:repeat(2,minmax(0,1fr))}.proform{grid-template-columns:1fr}}
 
+
+/* LUMO — finition visuelle professionnelle */
+:root{--ac:#10b981;--gl:rgba(16,185,129,.16)}
+:root[data-theme="dark"]{--ac:#34d399;--gl:rgba(52,211,153,.16)}
+body{letter-spacing:-.008em}
+.w{max-width:1180px;padding-left:clamp(16px,3vw,30px);padding-right:clamp(16px,3vw,30px)}
+header{box-shadow:0 6px 24px rgba(0,0,0,.06)}
+.hb{height:68px}
+.logo{font-size:17px;letter-spacing:.18em}
+.logo svg{width:26px;height:26px}
+.nv{gap:6px}
+.nv a{padding:10px 14px;border-radius:11px;font-weight:650;transition:background .2s,color .2s}
+.nv a[data-v="analyse"],.nv a[data-v="analyse"]:hover,.nv a[data-v="analyse"].on{background:transparent;color:var(--mu)}
+.nv a.on{background:var(--s2);color:var(--tx)}
+.btn,.ib,.cd,.fc,.pc,.plc{transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease,background .18s ease}
+.btn{border-radius:12px;min-height:42px}
+.btn:hover{border-color:var(--ac);transform:translateY(-1px)}
+.btn.p{box-shadow:0 5px 16px var(--gl)}
+.tk{background:var(--s1)}
+.tk div{padding:10px 0;font-size:12px}
+.hero{padding:76px 0 48px}
+.hero .w{text-align:left}
+.hero .bdg{margin-bottom:6px}
+.hero h1{margin:22px 0 16px;max-width:760px;font-size:clamp(38px,6vw,68px)}
+.hero .lead{margin:0 0 26px;max-width:650px}
+.hero .cta{justify-content:flex-start}
+.term{margin:42px 0 0;max-width:none;border-radius:20px;box-shadow:0 22px 70px rgba(0,0,0,.14)}
+.tb{padding:13px 16px}
+#hc{height:320px}
+.sec{padding:58px 0}
+.sec h2{max-width:760px}
+.gr{gap:16px}
+.fc{border-radius:18px;padding:22px;min-height:150px;box-shadow:0 5px 22px rgba(0,0,0,.025)}
+.fc:hover,.plc:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.07)}
+.pg{padding-top:38px;padding-bottom:48px}
+.pg>h1{font-size:clamp(30px,4vw,42px);letter-spacing:-.04em;margin-bottom:8px}
+.pg>h1+p{max-width:760px;line-height:1.65}
+.cd{border-radius:18px;box-shadow:0 5px 22px rgba(0,0,0,.025)}
+.ch{padding:16px 18px}
+.fm{padding:20px;border-radius:18px}
+.fm h3{font-size:18px;letter-spacing:-.025em}
+.fm label{font-size:11px;letter-spacing:.075em}
+input,select,textarea{border-radius:12px;min-height:44px}
+input:focus,select:focus,textarea:focus{box-shadow:0 0 0 3px var(--gl)}
+.pls{gap:14px}
+.plc{padding:19px;border-radius:16px;min-height:96px}
+.plc b{font-size:15px;margin-bottom:5px}
+.plc span{line-height:1.5}
+.toolgroup{margin:30px 0 13px;padding:0 2px}
+.toolgroup span{font-size:10px;letter-spacing:.13em;font-weight:850;color:var(--ac)}
+.toolgroup h2{font-size:23px;letter-spacing:-.035em;margin:4px 0}
+.toolgroup p{font-size:13px;color:var(--mu);margin:0}
+#outils-pro{padding:20px!important}
+#outils-pro>h2{font-size:24px;letter-spacing:-.035em}
+.progrid{gap:14px}
+.probox{border-radius:16px;padding:16px}
+.probox h3{font-size:15px;letter-spacing:-.02em}
+.probox .ch{padding:0 0 12px;margin-bottom:10px}
+.probox .ch h3{margin:0}
+.prohint{line-height:1.55}
+.hbr{padding:14px 18px}
+.hbr:hover{background:var(--s2)}
+.hbn b{font-size:16px}
+.hbp{font-variant-numeric:tabular-nums}
+.gh{padding:4px 0 12px}
+#v-graphique .lay{align-items:start}
+#v-graphique .rc{position:sticky;top:92px}
+#v-connexion .box{max-width:430px}
+#v-connexion .side{padding:clamp(28px,5vw,58px)}
+#v-connexion .main{padding:36px 24px}
+.tab{box-shadow:0 -8px 28px rgba(0,0,0,.08)}
+.tab a{font-weight:750}
+footer{padding-top:34px}
+@media(max-width:860px){
+ .hb{height:58px}
+ .hero{padding:48px 0 34px}
+ .hero .w{text-align:left}
+ .hero h1{font-size:clamp(35px,9vw,48px);margin:18px 0 12px}
+ .hero .cta{justify-content:flex-start}
+ .term{margin-top:28px;border-radius:16px}
+ #hc{height:230px}
+ .sec{padding:42px 0}
+ .gr{grid-template-columns:1fr 1fr;gap:10px}
+ .fc{padding:16px;min-height:140px}
+ .pg{padding-top:28px;padding-bottom:34px}
+ .cd,.fm{border-radius:15px}
+ .toolgroup{margin-top:24px}
+ #v-graphique .rc{position:static}
+ .tab{padding-top:8px}
+}
+@media(max-width:480px){
+ .gr{grid-template-columns:1fr}
+ .hero .cta .btn{flex:1}
+ .toolgroup h2{font-size:21px}
+ .fm{padding:15px}
+ .probox{padding:13px}
+}
+
 </style>
 </head>
 <body class="wait">
@@ -301,8 +399,8 @@ textarea{display:block}
 <section class="v on" id="v-accueil">
   <div class="hero"><div class="w">
     <span class="bdg"><i></i>Bêta · données crypto en direct via Binance</span>
-    <h1>Des analyses de trading <em>claires</em>, pensées pour l’Afrique.</h1>
-    <p class="lead">Choisissez une crypto spot prise en charge, une timeframe, et consultez un scénario éducatif avec entrée, stop loss et objectifs. Les données Forex seront ajoutées après connexion d’une source dédiée.</p>
+    <h1>Analysez le marché crypto avec <em>plus de méthode</em>.</h1>
+    <p class="lead">Suivez les principales cryptomonnaies, étudiez les graphiques et préparez vos décisions avec des outils clairs. Les données de marché proviennent de Binance.</p>
     <div class="cta"><a class="btn p" href="#analyse">Lancer une analyse →</a><a class="btn" href="#cours">Voir les mini-cours</a></div>
     <div class="term">
       <div class="tb"><i></i><i></i><i></i><span class="mono" id="hl">BTC · 5m · chargement des données Binance</span><b class="mono" id="hp"></b></div>
@@ -321,8 +419,8 @@ textarea{display:block}
     <h2>Tout ce qu’il faut pour analyser, rien de superflu.</h2>
     <p class="sub">Un outil simple et rapide, conçu pour les débutants et les traders intermédiaires.</p>
     <div class="gr">
-      <div class="fc rv"><small class="mono">01</small><h3>Spot et Forex</h3><p>Cryptos du marché spot, paires de devises majeures et or.</p></div>
-      <div class="fc rv"><small class="mono">02</small><h3>7 timeframes</h3><p>De 1 minute à 1 jour, pour le scalping comme pour le swing.</p></div>
+      <div class="fc rv"><small class="mono">01</small><h3>Marché crypto Spot</h3><p>Suivez les principales cryptomonnaies prises en charge.</p></div>
+      <div class="fc rv"><small class="mono">02</small><h3>Plusieurs timeframes</h3><p>Changez d’horizon pour observer les tendances du marché.</p></div>
       <div class="fc rv"><small class="mono">03</small><h3>Plan clair</h3><p>Entrée, stop loss et trois objectifs, présentés comme un scénario éducatif.</p></div>
       <div class="fc rv"><small class="mono">04</small><h3>Zones FVG, OB, imbalance</h3><p>Les zones importantes sont tracées automatiquement sur le graphique.</p></div>
       <div class="fc rv"><small class="mono">05</small><h3>Notifications de mouvement</h3><p>Soyez prévenu quand une crypto bouge d’environ 1 % ou 2 %.</p></div>
@@ -445,6 +543,7 @@ textarea{display:block}
     <a class="cd plc" href="#outils-calendrier"><b>Calendrier économique</b><span>Accès à un calendrier externe vérifiable</span></a>
     <a class="cd plc" href="#outils-pro"><b>Suite professionnelle</b><span>Order Book, Futures, Paper Trading, portefeuille et comparaison</span></a>
   </div>
+  <div class="toolgroup"><span>01 · PRÉPARER UNE OPÉRATION</span><h2>Gestion du risque</h2><p>Calculez votre exposition avant de prendre une position.</p></div>
   <div class="cd fm" id="outils-risque" style="margin-bottom:14px">
     <h3>1. Calculateur de risque et taille de position</h3>
     <div><label for="rkCapital">Capital (USD)</label><input id="rkCapital" type="number" min="0" step="any" value="1000"></div>
@@ -455,6 +554,7 @@ textarea{display:block}
     <button class="btn p" id="rkCalc" type="button" style="grid-column:1/-1">Calculer mon risque</button>
     <div class="res" id="rkResult" style="grid-column:1/-1">Entrez vos valeurs pour calculer la taille de position.</div>
   </div>
+  <div class="toolgroup"><span>02 · LIRE LE MARCHÉ</span><h2>Analyse et niveaux</h2><p>Repérez les mouvements, les zones et les configurations possibles.</p></div>
   <div class="cd" id="outils-scanner" style="padding:16px;margin-bottom:14px">
     <div class="ch"><b>2. Scanner de marché crypto</b><button class="btn" id="mkRefresh" type="button">Actualiser</button></div>
     <p style="color:var(--mu);font-size:13px">Classement des marchés Binance Spot selon la variation sur 24 h. Le volume est exprimé en USDT.</p>
@@ -474,6 +574,7 @@ textarea{display:block}
     <div id="fbResult" style="grid-column:1/-1"></div>
     <p style="grid-column:1/-1;color:var(--mu);font-size:12px;margin:0">Les niveaux horizontaux sont conservés sur cet appareil et dessinés sur le graphique de l'actif correspondant. Le tracé libre de lignes obliques n'est pas encore intégré.</p>
   </div>
+  <div class="toolgroup"><span>03 · SUIVRE SES POSITIONS</span><h2>Suivi et progression</h2><p>Gardez une trace de vos alertes, trades et tests historiques.</p></div>
   <div class="cd fm" id="outils-alertes" style="margin-bottom:14px">
     <h3>4. Alertes de prix</h3>
     <div><label for="alAsset">Crypto</label><select id="alAsset"><option>BTC</option><option>ETH</option><option>BNB</option><option>SOL</option><option>XRP</option></select></div>
