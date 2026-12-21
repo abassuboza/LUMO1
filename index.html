@@ -385,6 +385,17 @@ footer{padding-top:34px}
  .probox{padding:13px}
 }
 
+
+.chart-workspace{position:relative;overflow:visible}
+#chartTools{display:flex;align-items:center;gap:5px;padding:7px;background:#101216;border:1px solid #292d34;border-radius:12px;box-shadow:0 8px 24px #0004;z-index:4}
+#chartTools[data-dock="horizontal"]{flex-direction:row;justify-content:flex-start;overflow-x:auto;margin:9px 9px 4px;width:max-content;max-width:calc(100% - 18px)}
+#chartTools[data-dock="vertical"]{position:absolute;left:8px;top:58px;flex-direction:column;max-height:calc(100% - 90px);overflow-y:auto}
+#chartTools button{width:36px;height:36px;flex:0 0 36px;border:1px solid transparent;border-radius:8px;background:#1a1d23;color:#e8ebef;font-size:19px;display:grid;place-items:center}
+#chartTools button.on{background:var(--ac);color:#06140e;border-color:var(--ac)}
+#chartTools .ct-dock,#chartTools .ct-clear{color:#9ca3af}
+#chartTools[data-dock="vertical"]~canvas{touch-action:pan-y}
+#ac{touch-action:none}
+@media(min-width:760px){#chartTools[data-dock="horizontal"]{margin:10px 12px 4px}}
 </style>
 </head>
 <body class="wait">
@@ -478,7 +489,7 @@ footer{padding-top:34px}
   <div class="st" id="tfs" style="margin-bottom:12px;min-width:0"></div>
   <div class="cd" id="lim" style="display:none;padding:22px;margin-top:18px"><b style="font-size:17px">Limite atteinte pour aujourd’hui</b><p style="color:var(--mu);margin:8px 0">L’essai gratuit permet 2 analyses différentes par jour (un actif + une timeframe). Revenez demain, ou passez à Pro pour des analyses illimitées.</p><p style="color:var(--mu);margin:0 0 12px;font-size:13px">Analyses du jour : <span id="limL" class="mono"></span>. Vous pouvez les rouvrir gratuitement.</p><a class="btn p" href="#profil" style="display:inline-flex">Voir les offres Pro</a></div>
   <div class="lay" id="lay">
-    <div class="cd"><canvas id="ac"></canvas>
+    <div class="cd chart-workspace"><div class="chart-tools" id="chartTools" data-dock="horizontal" aria-label="Outils de dessin du graphique"><button type="button" class="ct-dock" id="ctDock" title="Basculer horizontal / vertical">↕</button><button type="button" class="ct-tool on" data-draw="cursor" title="Curseur">↖</button><button type="button" class="ct-tool" data-draw="hline" title="Ligne horizontale">━</button><button type="button" class="ct-tool" data-draw="vline" title="Ligne verticale">┃</button><button type="button" class="ct-tool" data-draw="trend" title="Ligne de tendance">／</button><button type="button" class="ct-tool" data-draw="rect" title="Rectangle">▱</button><button type="button" class="ct-clear" id="ctClear" title="Effacer les dessins">⌫</button></div><canvas id="ac"></canvas></div>
       <div class="zb"><span>← Glissez pour voir le passé · pincez pour zoomer</span><span><button class="ib" id="zo" type="button" aria-label="Dézoomer">−</button> <button class="ib" id="zi" type="button" aria-label="Zoomer">+</button> <button class="ib" id="zr" type="button" aria-label="Dernières bougies">⇥</button></span></div>
       <div class="lg"><label><input type="checkbox" id="tgF" checked><i style="background:var(--up)"></i>FVG</label><label><input type="checkbox" id="tgO" checked><i style="background:#6366f1"></i>OB</label><label><input type="checkbox" id="tgI" checked><i style="background:#f59e0b"></i>Imbalance</label></div>
       <div class="lg"><label><input type="checkbox" id="tgE20" checked><i style="background:#eab308"></i>EMA 20</label><label><input type="checkbox" id="tgE50"><i style="background:#06b6d4"></i>EMA 50</label></div>
@@ -850,7 +861,8 @@ function drawSMC(){var S=SM;if(!S)return;var cv=$("ac"),d=window.devicePixelRati
   c.forEach(function(k,i){var u=k[3]>=k[0],col=u?up:dn,cx=L+i*cw+cw/2;x.strokeStyle=col;x.fillStyle=col;x.beginPath();x.moveTo(cx,Y(k[1]));x.lineTo(cx,Y(k[2]));x.stroke();x.fillRect(cx-cw*.34,Y(Math.max(k[0],k[3])),cw*.68,Math.max(1,Math.abs(Y(k[0])-Y(k[3]))))});
   function plotMA(series,color){x.strokeStyle=color;x.lineWidth=1.5;x.beginPath();var started=false;series.forEach(function(v,i){if(v==null)return;var px=L+i*cw+cw/2,py=Y(v);if(!started){x.moveTo(px,py);started=true}else x.lineTo(px,py)});if(started)x.stroke()}
   if($("tgE20").checked)plotMA(e20,"#eab308");if($("tgE50").checked)plotMA(e50,"#06b6d4");userLv.forEach(function(l){var yy=Y(l.price);x.strokeStyle=l.type==="Support"?"#16a34a":"#dc6b6b";x.fillStyle=x.strokeStyle;x.setLineDash([3,4]);x.beginPath();x.moveTo(L,yy);x.lineTo(w-R,yy);x.stroke();x.setLineDash([]);x.fillText(l.type+" "+fmt(S.a,l.price),L+4,yy-4)});
-  S.lines.forEach(function(l){var yy=Y(l[0]);x.strokeStyle=l[2];x.fillStyle=l[2];x.setLineDash([5,4]);x.beginPath();x.moveTo(L,yy);x.lineTo(w-R,yy);x.stroke();x.setLineDash([]);x.fillText(l[1]+" "+fmt(a,l[0]),w-R+5,yy+3)})}
+  S.lines.forEach(function(l){var yy=Y(l[0]);x.strokeStyle=l[2];x.fillStyle=l[2];x.setLineDash([5,4]);x.beginPath();x.moveTo(L,yy);x.lineTo(w-R,yy);x.stroke();x.setLineDash([]);x.fillText(l[1]+" "+fmt(a,l[0]),w-R+5,yy+3)});
+  chartDrawings.filter(function(z){return z.key===S.key}).forEach(function(z){var x1=z.x1*w,y1=z.y1*h,x2=z.x2*w,y2=z.y2*h;x.save();x.strokeStyle="#f5c542";x.fillStyle="rgba(245,197,66,.12)";x.lineWidth=1.7;x.setLineDash([6,4]);x.beginPath();if(z.type==="hline"){x.moveTo(L,y1);x.lineTo(w-R,y1)}else if(z.type==="vline"){x.moveTo(x1,T);x.lineTo(x1,h-B)}else if(z.type==="trend"){x.moveTo(x1,y1);x.lineTo(x2,y2)}else if(z.type==="rect"){x.rect(Math.min(x1,x2),Math.min(y1,y2),Math.abs(x2-x1),Math.abs(y2-y1));x.fill()}x.stroke();x.restore()})}
 async function render(){
   tfs();var a=$("as").value,my=++rid,c;iaReset();
   $("tl").textContent=tf+" · chargement…";
@@ -870,18 +882,22 @@ async function render(){
   var zs=an.fvg.concat(an.ob,an.imb).sort(function(p,q){return q.i-p.i}).slice(0,8);
   $("zl").innerHTML=zs.length?zs.map(function(z){return'<div class="zr"><i style="background:'+zcol(z)+'"></i><b>'+(z.k==="IMB"?"Imbalance":z.k)+" "+(z.t==="b"?"haussier":"baissier")+'</b><span class="mono">'+fmt(a,z.lo)+" – "+fmt(a,z.hi)+'</span></div>'}).join(""):'<div class="nt">Aucune zone non comblée sur cette période.</div>'}
 
-(function(){var cv=$("ac"),pts={},pd=0,sx=0,so=0,sn=0;
-  function cwNow(){return Math.max(2,(cv.clientWidth-90)/Math.max(15,VW.n))}
-  cv.addEventListener("pointerdown",function(e){try{cv.setPointerCapture(e.pointerId)}catch(x){}pts[e.pointerId]=e;var ids=Object.keys(pts);
-    if(ids.length===1){sx=e.clientX;so=VW.off}else if(ids.length===2){var a=pts[ids[0]],b=pts[ids[1]];pd=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY);sn=VW.n}});
-  cv.addEventListener("pointermove",function(e){if(!pts[e.pointerId])return;pts[e.pointerId]=e;var ids=Object.keys(pts);
-    if(ids.length===1){VW.off=so+Math.round((e.clientX-sx)/cwNow());drawSMC()}
-    else if(ids.length===2&&pd>0){var a=pts[ids[0]],b=pts[ids[1]],d=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)||1;VW.n=Math.round(sn*pd/d);drawSMC()}});
-  ["pointerup","pointercancel"].forEach(function(ev){cv.addEventListener(ev,function(e){delete pts[e.pointerId];var ids=Object.keys(pts);if(ids.length===1){var p=pts[ids[0]];sx=p.clientX;so=VW.off}})});
-  cv.addEventListener("wheel",function(e){e.preventDefault();VW.n=Math.round(VW.n*(e.deltaY>0?1.15:.87));drawSMC()},{passive:false});
-  $("zi").onclick=function(){VW.n=Math.round(VW.n*.75);drawSMC()};
-  $("zo").onclick=function(){VW.n=Math.round(VW.n*1.35);drawSMC()};
-  $("zr").onclick=function(){VW.n=80;VW.off=0;drawSMC()};
+var chartDrawings=[];try{chartDrawings=JSON.parse(localStorage.getItem("lumo_chart_drawings")||"[]")}catch(e){chartDrawings=[]}
+var chartTool="cursor",chartDraft=null;
+function saveChartDrawings(){try{localStorage.setItem("lumo_chart_drawings",JSON.stringify(chartDrawings))}catch(e){}}
+function chartSetTool(t){chartTool=t;document.querySelectorAll(".ct-tool").forEach(function(b){b.classList.toggle("on",b.dataset.draw===t)});$("ac").style.cursor=t==="cursor"?"grab":"crosshair"}
+document.querySelectorAll(".ct-tool").forEach(function(b){b.onclick=function(){chartSetTool(b.dataset.draw)}});
+$("ctDock").onclick=function(){var el=$("chartTools"),v=el.dataset.dock==="horizontal"?"vertical":"horizontal";el.dataset.dock=v;$("ctDock").textContent=v==="horizontal"?"↕":"↔"};
+$("ctClear").onclick=function(){if(!SM)return;chartDrawings=chartDrawings.filter(function(z){return z.key!==SM.key});saveChartDrawings();drawSMC();toast("Dessins effacés pour ce graphique.")};
+(function(){var cv=$("ac"),pts={},pd=0,sx=0,so=0,sn=0,drag=false;
+ function cwNow(){return Math.max(2,(cv.clientWidth-90)/Math.max(15,VW.n))}
+ function pos(e){var r=cv.getBoundingClientRect();return{x:Math.max(0,Math.min(1,(e.clientX-r.left)/r.width)),y:Math.max(0,Math.min(1,(e.clientY-r.top)/r.height))}}
+ cv.addEventListener("pointerdown",function(e){if(chartTool!=="cursor"&&SM){e.preventDefault();var p=pos(e);if(chartTool==="hline"||chartTool==="vline"){chartDrawings.push({key:SM.key,type:chartTool,x1:p.x,y1:p.y,x2:p.x,y2:p.y});saveChartDrawings();drawSMC()}else{chartDraft={key:SM.key,type:chartTool,x1:p.x,y1:p.y,x2:p.x,y2:p.y};drag=true;try{cv.setPointerCapture(e.pointerId)}catch(x){}drawSMC()}return}
+ try{cv.setPointerCapture(e.pointerId)}catch(x){}pts[e.pointerId]=e;var ids=Object.keys(pts);if(ids.length===1){sx=e.clientX;so=VW.off}else if(ids.length===2){var a=pts[ids[0]],b=pts[ids[1]];pd=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY);sn=VW.n}});
+ cv.addEventListener("pointermove",function(e){if(chartDraft&&drag){var p=pos(e);chartDraft.x2=p.x;chartDraft.y2=p.y;drawSMC();return}if(!pts[e.pointerId])return;pts[e.pointerId]=e;var ids=Object.keys(pts);if(ids.length===1){VW.off=so+Math.round((e.clientX-sx)/cwNow());drawSMC()}else if(ids.length===2&&pd>0){var a=pts[ids[0]],b=pts[ids[1]],d=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)||1;VW.n=Math.round(sn*pd/d);drawSMC()}});
+ ["pointerup","pointercancel"].forEach(function(ev){cv.addEventListener(ev,function(e){if(chartDraft&&drag){drag=false;chartDrawings.push(chartDraft);chartDraft=null;saveChartDrawings();drawSMC();return}delete pts[e.pointerId];var ids=Object.keys(pts);if(ids.length===1){var p=pts[ids[0]];sx=p.clientX;so=VW.off}})});
+ cv.addEventListener("wheel",function(e){if(chartTool!=="cursor")return;e.preventDefault();VW.n=Math.round(VW.n*(e.deltaY>0?1.15:.87));drawSMC()},{passive:false});
+ $("zi").onclick=function(){VW.n=Math.round(VW.n*.75);drawSMC()};$("zo").onclick=function(){VW.n=Math.round(VW.n*1.35);drawSMC()};$("zr").onclick=function(){VW.n=80;VW.off=0;drawSMC()};
 })();
 $("as").onchange=render;$("rf").onclick=render;["tgF","tgO","tgI"].forEach(function(i){$(i).onchange=drawSMC});
 function say(id,t){$(id).textContent=t}
