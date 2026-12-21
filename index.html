@@ -396,6 +396,24 @@ footer{padding-top:34px}
 #chartTools[data-dock="vertical"]~canvas{touch-action:pan-y}
 #ac{touch-action:none}
 @media(min-width:760px){#chartTools[data-dock="horizontal"]{margin:10px 12px 4px}}
+
+body.lumo-chart-full{overflow:hidden}
+body.lumo-chart-full>header,body.lumo-chart-full>#nv,body.lumo-chart-full>footer,body.lumo-chart-full>#tab{display:none!important}
+body.lumo-chart-full #v-graphique{display:block!important;position:fixed!important;inset:0!important;z-index:99999!important;overflow:auto!important;background:var(--bg)!important;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)!important}
+body.lumo-chart-full #v-graphique>.w{width:100%!important;max-width:none!important;margin:0!important;padding:8px 8px 14px!important}
+body.lumo-chart-full #v-graphique .gh{position:sticky;top:0;z-index:20;background:var(--bg);padding:5px 0 8px}
+body.lumo-chart-full #v-graphique .gh>a{display:none!important}
+body.lumo-chart-full #v-graphique .gh .tag{display:none!important}
+body.lumo-chart-full #v-graphique .qt{margin-top:4px!important}
+body.lumo-chart-full #v-graphique #tfs{overflow-x:auto;white-space:nowrap;padding:6px 0!important;margin-bottom:5px!important}
+body.lumo-chart-full #v-graphique .lay{display:block!important}
+body.lumo-chart-full #v-graphique .chart-workspace{margin:0!important;padding:0!important;border-radius:10px;overflow:hidden}
+body.lumo-chart-full #v-graphique #ac{height:calc(100dvh - 205px)!important;min-height:390px!important;width:100%!important}
+body.lumo-chart-full #v-graphique .zb,body.lumo-chart-full #v-graphique .lg{display:none!important}
+body.lumo-chart-full #v-graphique #chartTools[data-dock="vertical"]{top:52px;max-height:calc(100dvh - 230px)}
+body.lumo-chart-full #v-graphique #chartTools[data-dock="horizontal"]{position:absolute;top:4px;left:4px;margin:0;max-width:calc(100% - 65px)}
+body.lumo-chart-full #v-graphique #chartExpand{background:var(--ac);color:#07130e;border-color:var(--ac)}
+@media(max-width:600px){body.lumo-chart-full #v-graphique #ac{height:calc(100dvh - 190px)!important}}
 </style>
 </head>
 <body class="wait">
@@ -483,7 +501,7 @@ footer{padding-top:34px}
 </div></section>
 
 <section class="v" id="v-graphique"><div class="w pg">
-  <div class="gh"><a class="btn" href="#analyse" style="padding:8px 12px">← Liste</a><div class="gt"><b id="nm">BTC</b><span id="tl" class="mono">1h</span></div><button class="ib" id="fs" type="button" aria-label="Favori">☆</button><button class="ib" id="rf" type="button" aria-label="Actualiser">↻</button><span class="tag up" id="bi">Scénario haussier</span></div>
+  <div class="gh"><a class="btn" href="#analyse" style="padding:8px 12px">← Liste</a><div class="gt"><b id="nm">BTC</b><span id="tl" class="mono">1h</span></div><button class="ib" id="fs" type="button" aria-label="Favori">☆</button><button class="ib" id="rf" type="button" aria-label="Actualiser">↻</button><button class="ib" id="chartExpand" type="button" aria-label="Plein écran" title="Agrandir le graphique">⛶</button><span class="tag up" id="bi">Scénario haussier</span></div>
   <input type="hidden" id="as" value="BTC">
   <div class="qt mono" id="qt" style="margin-top:12px"></div>
   <div class="st" id="tfs" style="margin-bottom:12px;min-width:0"></div>
@@ -882,6 +900,11 @@ async function render(){
   var zs=an.fvg.concat(an.ob,an.imb).sort(function(p,q){return q.i-p.i}).slice(0,8);
   $("zl").innerHTML=zs.length?zs.map(function(z){return'<div class="zr"><i style="background:'+zcol(z)+'"></i><b>'+(z.k==="IMB"?"Imbalance":z.k)+" "+(z.t==="b"?"haussier":"baissier")+'</b><span class="mono">'+fmt(a,z.lo)+" – "+fmt(a,z.hi)+'</span></div>'}).join(""):'<div class="nt">Aucune zone non comblée sur cette période.</div>'}
 
+var chartFull=false;
+function setChartFull(v){chartFull=!!v;document.body.classList.toggle("lumo-chart-full",chartFull);$("chartExpand").textContent=chartFull?"⤢":"⛶";$("chartExpand").setAttribute("aria-label",chartFull?"Quitter le plein écran":"Plein écran");$("chartExpand").title=chartFull?"Quitter le plein écran":"Agrandir le graphique";if(typeof drawSMC==="function")setTimeout(drawSMC,80)}
+$("chartExpand").onclick=function(){setChartFull(!chartFull)};
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&chartFull)setChartFull(false)});
+window.addEventListener("resize",function(){if(chartFull&&typeof drawSMC==="function")setTimeout(drawSMC,80)});
 var chartDrawings=[];try{chartDrawings=JSON.parse(localStorage.getItem("lumo_chart_drawings")||"[]")}catch(e){chartDrawings=[]}
 var chartTool="cursor",chartDraft=null;
 function saveChartDrawings(){try{localStorage.setItem("lumo_chart_drawings",JSON.stringify(chartDrawings))}catch(e){}}
