@@ -559,6 +559,52 @@ body{letter-spacing:-.008em} .w{width:min(100%,1240px)}
 #v-graphique .chart-workspace:has(#chartTools[data-dock="vertical"]){grid-template-rows:minmax(360px,55vh)}
 #v-graphique .chart-workspace:has(#chartTools[data-dock="vertical"]) #ac{min-height:360px}
 }
+
+/* LUMO — responsive trading terminal (mobile chart / desktop pro) */
+:root{color-scheme:dark}
+#v-graphique .pg{max-width:1680px;padding-top:18px;padding-bottom:42px}
+#v-graphique .lay{grid-template-columns:minmax(0,1fr) minmax(300px,360px);gap:16px;align-items:start}
+#v-graphique .chart-workspace{position:relative;min-width:0;overflow:hidden;background:#080d12;border:1px solid #1d2932;border-radius:16px}
+#v-graphique #ac{height:clamp(430px,58vh,760px);min-height:430px;background:#080d12}
+#v-graphique .rc{position:sticky;top:86px;gap:12px}
+#v-graphique .rc>.cd{background:#0d141b;border-color:#1d2932;border-radius:14px}
+#v-graphique .rc .ch,#v-graphique .rc .r,#v-graphique .rc .nt{border-color:#1d2932}
+#v-graphique .chart-tools{z-index:4}
+#v-graphique .chart-tools button{min-width:38px;min-height:38px}
+#v-graphique .qt{background:#0d141b;border-color:#1d2932;color:#9aa8b5}
+#v-graphique .st,#v-graphique .zb,#v-graphique .lg{background:#0d141b;border-color:#1d2932}
+#v-graphique .indg span{background:#111a22;border-color:#25313b;color:#aab5c0}
+#v-graphique .gh #chartExpand{background:var(--ac);color:#04130c;border-color:var(--ac);width:42px;height:42px;font-size:19px}
+@media(min-width:861px){
+ #v-graphique .pg{padding-left:28px;padding-right:28px}
+ #v-graphique .chart-tools[data-dock="vertical"]{position:absolute;left:10px;top:14px;display:flex;flex-direction:column;max-height:calc(100% - 28px);overflow:auto;background:rgba(5,10,15,.94);border:1px solid #26343e;border-radius:12px;padding:6px;backdrop-filter:blur(12px)}
+ #v-graphique .chart-tools[data-dock="horizontal"]{display:flex;flex-direction:row;overflow-x:auto;background:#0d141b;border-bottom:1px solid #1d2932;padding:7px}
+}
+@media(max-width:860px){
+ body{padding-bottom:calc(66px + env(safe-area-inset-bottom,0px))}
+ #v-graphique .pg{width:100%;padding:12px 10px 24px}
+ #v-graphique .gh{grid-template-columns:minmax(0,1fr) auto auto;gap:8px;padding-bottom:10px}
+ #v-graphique .gh .tag{grid-column:1/-1}
+ #v-graphique .gt b{font-size:26px}
+ #v-graphique .qt{margin:8px 0;font-size:11px}
+ #v-graphique .st{min-width:0;overflow-x:auto;flex:none;width:100%}
+ #v-graphique .st button{min-width:43px}
+ #v-graphique .lay{display:flex;flex-direction:column;gap:10px;margin-top:8px}
+ #v-graphique .chart-workspace{width:100%;border-radius:12px}
+ #v-graphique #ac{height:clamp(360px,57vh,560px);min-height:360px}
+ #v-graphique .chart-tools[data-dock="horizontal"]{display:flex;position:relative;top:auto;left:auto;max-width:100%;overflow-x:auto;white-space:nowrap;border-radius:0;padding:7px;gap:5px}
+ #v-graphique .chart-tools[data-dock="vertical"]{position:absolute;z-index:5;left:7px;top:8px;bottom:8px;display:flex;flex-direction:column;max-height:calc(100% - 16px);overflow-y:auto;background:rgba(5,10,15,.95);border:1px solid #26343e;border-radius:11px;padding:5px}
+ #v-graphique .chart-tools button{flex:none;min-width:36px;min-height:36px}
+ #v-graphique .rc{position:static;width:100%;grid-template-columns:1fr}
+ #v-graphique .rc>.cd{width:100%}
+ #v-graphique .zb{font-size:11px;gap:6px;flex-wrap:wrap}
+ #v-graphique .lg{gap:12px}
+ #v-graphique #iaC{margin-top:10px}
+ .tab{display:flex;justify-content:space-around;gap:2px}
+ .tab a{flex:1;min-width:0}
+}
+@media(max-width:420px){#v-graphique .gh .ib{width:34px;height:34px}#v-graphique #ac{height:390px}.tab a{font-size:10px}}
+
 </style>
 </head>
 <body class="wait">
@@ -927,11 +973,11 @@ body{letter-spacing:-.008em} .w{width:min(100%,1240px)}
 
 <footer><div class="w">Information éducative, pas un conseil en investissement. Le trading comporte des risques de perte. Aucun gain n’est garanti.<br><a href="#conditions" style="text-decoration:underline">Conditions d’utilisation</a> · <a href="#confidentialite" style="text-decoration:underline">Confidentialité</a><br>© 2026 Lumo</div></footer>
 <div class="toast" id="toast" role="status"></div>
-<nav class="tab" id="tab">
+<nav class="tab" id="tab" aria-label="Navigation principale">
   <a href="#accueil" data-v="accueil"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4z"/></svg>Accueil</a>
-  
+  <a href="#scanner" data-v="scanner"><svg viewBox="0 0 24 24"><path d="M4 19V5m0 14h16M7 15l3-4 3 2 5-7"/></svg>Scanner</a>
   <a href="#analyse" data-v="analyse" class="mid"><i><svg viewBox="0 0 24 24"><path d="M4 18l5-6 4 3 7-9M16 6h4v4"/></svg></i>Analyses</a>
-  <a href="#plus" data-v="plus"><svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>Plus</a>
+  <a href="#outils-journal" data-v="outils"><svg viewBox="0 0 24 24"><path d="M6 4h12v16H6zM9 8h6M9 12h6M9 16h4"/></svg>Journal</a>
   <a href="#profil" data-v="profil"><svg viewBox="0 0 24 24"><path d="M12 4a4 4 0 100 8 4 4 0 000-8zM4 21c1-4 4-6 8-6s7 2 8 6"/></svg>Profil</a>
 </nav>
 
@@ -1151,6 +1197,7 @@ function route(){var h=location.hash.replace("#",""),jump=null;if(h.indexOf("out
   $("v-dash").classList.remove("on");window.scrollTo(0,0);if(jump&&$(jump)){ $(jump).scrollIntoView({behavior:"smooth",block:"start"}); }if(h==="analyse")hbOpen();if(h==="graphique")render();if(h==="outils"){loadMarketScanner();loadProTools();}else if(OB_SOCKET){try{OB_SOCKET.close()}catch(e){}}if(h==="accueil")hdraw();if(h==="favoris")favRender();if(h==="marches")mzRender();if(h==="profil")pfRender();if(h==="scanner")scInit();if(h==="glossaire")glRender();if(h==="actualites")nwOpen();if(h==="fil")filOpen();else filStop();homeSwap()}
 window.addEventListener("hashchange",route);
 window.addEventListener("resize",function(){if($("v-graphique").classList.contains("on"))drawSMC();else if($("v-accueil").classList.contains("on"))hdraw()});
+document.documentElement.setAttribute("data-theme","dark");
 $("th").onclick=function(){var r=document.documentElement,dk=css("--bg")==="#08090b";r.setAttribute("data-theme",dk?"light":"dark");route()};
 if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("s");io.unobserve(e.target)}})},{threshold:.15});document.querySelectorAll(".rv").forEach(function(e){io.observe(e)})}else document.querySelectorAll(".rv").forEach(function(e){e.classList.add("s")});
 
