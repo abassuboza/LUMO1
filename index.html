@@ -287,425 +287,12 @@ textarea{display:block}
 
 .progrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}.probox{padding:15px}.probox h3{margin:0 0 10px}.prorow{display:grid;grid-template-columns:1fr auto;gap:8px;padding:9px 0;border-bottom:1px solid var(--bd);align-items:center}.prorow:last-child{border:0}.heat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.heat a{padding:10px;border:1px solid var(--bd);border-radius:10px;background:var(--sf);display:grid;gap:3px}.heat b{font-size:13px}.heat strong{font-size:16px}.tagok{color:var(--up)}.tagbad{color:var(--dn)}.proform{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.proform button{grid-column:1/-1}.prohint{font-size:12px;color:var(--mu);margin:8px 0 0}.depthbar{height:7px;border-radius:8px;background:var(--s2);overflow:hidden}.depthbar i{display:block;height:100%;background:var(--up)}.depthbar.sell i{background:var(--dn)}@media(max-width:650px){.progrid{grid-template-columns:1fr}.heat{grid-template-columns:repeat(2,minmax(0,1fr))}.proform{grid-template-columns:1fr}}
 
-
-/* LUMO — finition visuelle professionnelle */
-:root{--ac:#10b981;--gl:rgba(16,185,129,.16)}
-:root[data-theme="dark"]{--ac:#34d399;--gl:rgba(52,211,153,.16)}
-body{letter-spacing:-.008em}
-.w{max-width:1180px;padding-left:clamp(16px,3vw,30px);padding-right:clamp(16px,3vw,30px)}
-header{box-shadow:0 6px 24px rgba(0,0,0,.06)}
-.hb{height:68px}
-.logo{font-size:17px;letter-spacing:.18em}
-.logo svg{width:26px;height:26px}
-.nv{gap:6px}
-.nv a{padding:10px 14px;border-radius:11px;font-weight:650;transition:background .2s,color .2s}
-.nv a[data-v="analyse"],.nv a[data-v="analyse"]:hover,.nv a[data-v="analyse"].on{background:transparent;color:var(--mu)}
-.nv a.on{background:var(--s2);color:var(--tx)}
-.btn,.ib,.cd,.fc,.pc,.plc{transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease,background .18s ease}
-.btn{border-radius:12px;min-height:42px}
-.btn:hover{border-color:var(--ac);transform:translateY(-1px)}
-.btn.p{box-shadow:0 5px 16px var(--gl)}
-.tk{background:var(--s1)}
-.tk div{padding:10px 0;font-size:12px}
-.hero{padding:76px 0 48px}
-.hero .w{text-align:left}
-.hero .bdg{margin-bottom:6px}
-.hero h1{margin:22px 0 16px;max-width:760px;font-size:clamp(38px,6vw,68px)}
-.hero .lead{margin:0 0 26px;max-width:650px}
-.hero .cta{justify-content:flex-start}
-.term{margin:42px 0 0;max-width:none;border-radius:20px;box-shadow:0 22px 70px rgba(0,0,0,.14)}
-.tb{padding:13px 16px}
-#hc{height:320px}
-.sec{padding:58px 0}
-.sec h2{max-width:760px}
-.gr{gap:16px}
-.fc{border-radius:18px;padding:22px;min-height:150px;box-shadow:0 5px 22px rgba(0,0,0,.025)}
-.fc:hover,.plc:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.07)}
-.pg{padding-top:38px;padding-bottom:48px}
-.pg>h1{font-size:clamp(30px,4vw,42px);letter-spacing:-.04em;margin-bottom:8px}
-.pg>h1+p{max-width:760px;line-height:1.65}
-.cd{border-radius:18px;box-shadow:0 5px 22px rgba(0,0,0,.025)}
-.ch{padding:16px 18px}
-.fm{padding:20px;border-radius:18px}
-.fm h3{font-size:18px;letter-spacing:-.025em}
-.fm label{font-size:11px;letter-spacing:.075em}
-input,select,textarea{border-radius:12px;min-height:44px}
-input:focus,select:focus,textarea:focus{box-shadow:0 0 0 3px var(--gl)}
-.pls{gap:14px}
-.plc{padding:19px;border-radius:16px;min-height:96px}
-.plc b{font-size:15px;margin-bottom:5px}
-.plc span{line-height:1.5}
-.toolgroup{margin:30px 0 13px;padding:0 2px}
-.toolgroup span{font-size:10px;letter-spacing:.13em;font-weight:850;color:var(--ac)}
-.toolgroup h2{font-size:23px;letter-spacing:-.035em;margin:4px 0}
-.toolgroup p{font-size:13px;color:var(--mu);margin:0}
-#outils-pro{padding:20px!important}
-#outils-pro>h2{font-size:24px;letter-spacing:-.035em}
-.progrid{gap:14px}
-.probox{border-radius:16px;padding:16px}
-.probox h3{font-size:15px;letter-spacing:-.02em}
-.probox .ch{padding:0 0 12px;margin-bottom:10px}
-.probox .ch h3{margin:0}
-.prohint{line-height:1.55}
-.hbr{padding:14px 18px}
-.hbr:hover{background:var(--s2)}
-.hbn b{font-size:16px}
-.hbp{font-variant-numeric:tabular-nums}
-.gh{padding:4px 0 12px}
-#v-graphique .lay{align-items:start}
-#v-graphique .rc{position:sticky;top:92px}
-#v-connexion .box{max-width:430px}
-#v-connexion .side{padding:clamp(28px,5vw,58px)}
-#v-connexion .main{padding:36px 24px}
-.tab{box-shadow:0 -8px 28px rgba(0,0,0,.08)}
-.tab a{font-weight:750}
-footer{padding-top:34px}
-@media(max-width:860px){
- .hb{height:58px}
- .hero{padding:48px 0 34px}
- .hero .w{text-align:left}
- .hero h1{font-size:clamp(35px,9vw,48px);margin:18px 0 12px}
- .hero .cta{justify-content:flex-start}
- .term{margin-top:28px;border-radius:16px}
- #hc{height:230px}
- .sec{padding:42px 0}
- .gr{grid-template-columns:1fr 1fr;gap:10px}
- .fc{padding:16px;min-height:140px}
- .pg{padding-top:28px;padding-bottom:34px}
- .cd,.fm{border-radius:15px}
- .toolgroup{margin-top:24px}
- #v-graphique .rc{position:static}
- .tab{padding-top:8px}
-}
-@media(max-width:480px){
- .gr{grid-template-columns:1fr}
- .hero .cta .btn{flex:1}
- .toolgroup h2{font-size:21px}
- .fm{padding:15px}
- .probox{padding:13px}
-}
-
-
-.chart-workspace{position:relative;overflow:visible}
-#chartTools{display:flex;align-items:center;gap:5px;padding:7px;background:#101216;border:1px solid #292d34;border-radius:12px;box-shadow:0 8px 24px #0004;z-index:4}
-#chartTools[data-dock="horizontal"]{flex-direction:row;justify-content:flex-start;overflow-x:auto;margin:9px 9px 4px;width:max-content;max-width:calc(100% - 18px)}
-#chartTools[data-dock="vertical"]{position:absolute;left:8px;top:58px;flex-direction:column;max-height:calc(100% - 90px);overflow-y:auto}
-#chartTools button{width:36px;height:36px;flex:0 0 36px;border:1px solid transparent;border-radius:8px;background:#1a1d23;color:#e8ebef;font-size:19px;display:grid;place-items:center}
-#chartTools button.on{background:var(--ac);color:#06140e;border-color:var(--ac)}
-#chartTools .ct-dock,#chartTools .ct-clear{color:#9ca3af}
-#chartTools[data-dock="vertical"]~canvas{touch-action:pan-y}
-#ac{touch-action:none}
-@media(min-width:760px){#chartTools[data-dock="horizontal"]{margin:10px 12px 4px}}
-
-body.lumo-chart-full{overflow:hidden}
-body.lumo-chart-full>header,body.lumo-chart-full>#nv,body.lumo-chart-full>footer,body.lumo-chart-full>#tab{display:none!important}
-body.lumo-chart-full #v-graphique{display:block!important;position:fixed!important;inset:0!important;z-index:99999!important;overflow:auto!important;background:var(--bg)!important;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)!important}
-body.lumo-chart-full #v-graphique>.w{width:100%!important;max-width:none!important;margin:0!important;padding:8px 8px 14px!important}
-body.lumo-chart-full #v-graphique .gh{position:sticky;top:0;z-index:20;background:var(--bg);padding:5px 0 8px}
-body.lumo-chart-full #v-graphique .gh>a{display:none!important}
-body.lumo-chart-full #v-graphique .gh .tag{display:none!important}
-body.lumo-chart-full #v-graphique .qt{margin-top:4px!important}
-body.lumo-chart-full #v-graphique #tfs{overflow-x:auto;white-space:nowrap;padding:6px 0!important;margin-bottom:5px!important}
-body.lumo-chart-full #v-graphique .lay{display:block!important}
-body.lumo-chart-full #v-graphique .chart-workspace{margin:0!important;padding:0!important;border-radius:10px;overflow:hidden}
-body.lumo-chart-full #v-graphique #ac{height:calc(100dvh - 205px)!important;min-height:390px!important;width:100%!important}
-body.lumo-chart-full #v-graphique .zb,body.lumo-chart-full #v-graphique .lg{display:none!important}
-body.lumo-chart-full #v-graphique #chartTools[data-dock="vertical"]{top:52px;max-height:calc(100dvh - 230px)}
-body.lumo-chart-full #v-graphique #chartTools[data-dock="horizontal"]{position:absolute;top:4px;left:4px;margin:0;max-width:calc(100% - 65px)}
-body.lumo-chart-full #v-graphique #chartExpand{background:var(--ac);color:#07130e;border-color:var(--ac)}
-@media(max-width:600px){body.lumo-chart-full #v-graphique #ac{height:calc(100dvh - 190px)!important}}
-/* LUMO PRO — chart workspace refinement */
-#v-graphique .pg{max-width:1480px;padding-top:22px;padding-bottom:36px}
-#v-graphique .gh{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;align-items:center;gap:10px;padding:5px 0 14px;border-bottom:1px solid var(--bd)}
-#v-graphique .gt{min-width:0}
-#v-graphique .gt b{font-size:clamp(24px,3vw,32px);letter-spacing:-.04em}
-#v-graphique .gt span{font-size:12px;letter-spacing:.02em}
-#v-graphique .gh .tag{grid-column:1/-1;justify-self:start;margin-top:2px}
-#v-graphique .qt{display:block;width:max-content;max-width:100%;margin:12px 0 8px;padding:6px 11px;border-radius:8px;font-size:11px;background:var(--s2)}
-#v-graphique #tfs{display:flex;gap:5px;overflow-x:auto;white-space:nowrap;padding:5px 0 11px;margin:0!important;scrollbar-width:none}
-#v-graphique #tfs::-webkit-scrollbar{display:none}
-#v-graphique .lay{display:grid;grid-template-columns:minmax(0,1fr) 310px;align-items:start;gap:16px;margin-top:8px}
-#v-graphique .chart-workspace{min-width:0;display:flex;flex-direction:column;gap:0;overflow:hidden;border-radius:14px;background:var(--s1);border:1px solid var(--bd);box-shadow:0 12px 32px rgba(0,0,0,.12)}
-#v-graphique #chartTools{position:relative;inset:auto;display:flex;align-items:center;gap:6px;flex:none;padding:9px 10px;margin:0;width:100%;max-width:none;overflow-x:auto;overflow-y:hidden;border:0;border-bottom:1px solid var(--bd);border-radius:0;background:var(--s2);box-shadow:none;scrollbar-width:none}
-#v-graphique #chartTools::-webkit-scrollbar{display:none}
-#v-graphique #chartTools button{width:38px;height:38px;flex:0 0 38px;border:1px solid var(--bd);border-radius:9px;background:var(--s1);color:var(--tx);font-size:18px}
-#v-graphique #chartTools button.on{background:var(--ac);border-color:var(--ac);color:var(--act)}
-#v-graphique #chartTools .ct-dock{margin-right:5px;color:var(--mu)}
-#v-graphique #chartTools .ct-clear{margin-left:auto;color:var(--dn)}
-#v-graphique #ac{display:block;width:100%;height:clamp(390px,58vh,690px);min-width:0;background:var(--s1);touch-action:none}
-#v-graphique .chart-workspace:has(#chartTools[data-dock="vertical"]){display:grid;grid-template-columns:58px minmax(0,1fr);grid-template-rows:minmax(390px,1fr);align-items:stretch}
-#v-graphique .chart-workspace:has(#chartTools[data-dock="vertical"]) #chartTools{grid-column:1;grid-row:1;flex-direction:column;align-items:center;overflow-x:hidden;overflow-y:auto;width:58px;max-height:none;padding:10px 7px;border-right:1px solid var(--bd);border-bottom:0}
-#v-graphique .chart-workspace:has(#chartTools[data-dock="vertical"]) #chartTools .ct-clear{margin:4px 0 0}
-#v-graphique .chart-workspace:has(#chartTools[data-dock="vertical"]) #ac{grid-column:2;grid-row:1;height:clamp(390px,58vh,690px)}
-#v-graphique .zb{border-top:1px solid var(--bd);background:var(--s1);padding:9px 13px}
-#v-graphique .lg{gap:12px;padding:11px 14px;background:var(--s1);font-size:12px}
-#v-graphique .rc{position:sticky;top:14px;gap:12px}
-#v-graphique .rc>.cd{overflow:hidden;border-radius:14px}
-#v-graphique .rc .ch{padding:14px 16px}
-#v-graphique .rc .r{padding:11px 16px;font-size:13px}
-#v-graphique .indg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
-#v-graphique .indg span{padding:10px;border:1px solid var(--bd);border-radius:9px;background:var(--s2);font-size:12px}
-body.lumo-chart-full #v-graphique{overflow:auto!important}
-body.lumo-chart-full #v-graphique>.w{max-width:none!important;padding:8px 10px 16px!important}
-body.lumo-chart-full #v-graphique .gh{grid-template-columns:minmax(0,1fr) auto auto;padding-bottom:8px}
-body.lumo-chart-full #v-graphique .gh .tag{display:none!important}
-body.lumo-chart-full #v-graphique .lay{display:block!important;margin-top:5px}
-body.lumo-chart-full #v-graphique .rc,body.lumo-chart-full #v-graphique .lg,body.lumo-chart-full #v-graphique .indg,body.lumo-chart-full #v-graphique .hlp{display:none!important}
-body.lumo-chart-full #v-graphique .chart-workspace{width:100%;border-radius:12px}
-body.lumo-chart-full #v-graphique #ac{height:clamp(430px,68dvh,850px)!important}
-body.lumo-chart-full #v-graphique .chart-workspace:has(#chartTools[data-dock="vertical"]){grid-template-columns:58px minmax(0,1fr)}
-body.lumo-chart-full #v-graphique .chart-workspace:has(#chartTools[data-dock="vertical"]) #ac{height:clamp(430px,68dvh,850px)!important}
-body.lumo-chart-full #v-graphique #chartTools[data-dock="horizontal"]{position:relative;inset:auto;margin:0;width:100%;max-width:none}
-@media(max-width:760px){
- #v-graphique .pg{padding:12px 10px 26px}
- #v-graphique .lay{grid-template-columns:minmax(0,1fr);gap:12px}
- #v-graphique .rc{position:static;grid-template-columns:1fr}
- #v-graphique .gt b{font-size:25px}
- #v-graphique .gh{gap:7px}
- #v-graphique .gh .ib{width:36px;height:36px}
- #v-graphique #ac{height:clamp(380px,55vh,620px)}
- #v-graphique .chart-workspace:has(#chartTools[data-dock="vertical"]) #ac{height:clamp(380px,55vh,620px)}
- #v-graphique #chartTools{padding:7px;gap:5px}
- #v-graphique #chartTools button{width:36px;height:36px;flex-basis:36px}
- #v-graphique .zb{font-size:11px}
- body.lumo-chart-full #v-graphique #ac,body.lumo-chart-full #v-graphique .chart-workspace:has(#chartTools[data-dock="vertical"]) #ac{height:clamp(430px,67dvh,780px)!important}
-}
-@media(max-width:390px){
- #v-graphique .gh{grid-template-columns:minmax(0,1fr) auto auto auto}
- #v-graphique .gh .tag{font-size:10px}
- #v-graphique .indg{grid-template-columns:1fr 1fr}
-}
-/* LUMO product interface refinement */
-:root{--radius-card:18px;--shadow-card:0 12px 34px rgba(0,0,0,.10)}
-body{letter-spacing:-.008em} .w{width:min(100%,1240px)}
-:focus-visible{outline:2px solid var(--ac)!important;outline-offset:3px}
-.btn,.ib,.tab a,.nv a{transition:background .18s ease,border-color .18s ease,color .18s ease,transform .18s ease}
-.btn:active,.ib:active{transform:scale(.97)}
-.cd,.fc,.pc{border-radius:var(--radius-card);box-shadow:var(--shadow-card)}
-.pg{padding-top:clamp(24px,4vw,46px);padding-bottom:clamp(34px,5vw,60px)}
-#v-analyse .hbs{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;max-width:760px}
-#v-analyse .hbs input{min-width:0}
-#v-analyse .hbh{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:28px 0 12px}
-#v-analyse #hbL{overflow:hidden}
-#v-analyse #hbL .r{align-items:center;gap:12px;padding:17px 18px}
-#v-graphique .pg{max-width:1480px}
-#v-graphique .gh{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto auto;align-items:center;gap:12px;padding:4px 0 16px;border-bottom:1px solid var(--bd)}
-#v-graphique .gt{display:flex;align-items:baseline;gap:10px;min-width:0}
-#v-graphique .gt b{font-size:clamp(22px,3vw,30px);letter-spacing:-.04em}
-#v-graphique .gt span{font-size:12px;color:var(--mu);overflow:hidden;text-overflow:ellipsis}
-#v-graphique .gh .tag{grid-column:2/-1;justify-self:start}
-#v-graphique .qt{display:flex;align-items:center;min-height:32px;color:var(--mu);font-size:12px}
-#v-graphique #tfs{display:flex;gap:4px;overflow-x:auto;padding:5px;margin:4px 0 14px;background:var(--s1);border:1px solid var(--bd);border-radius:12px}
-#v-graphique #tfs button{min-width:42px;padding:9px 12px;border:0;border-radius:8px;background:transparent;color:var(--mu);font-weight:750}
-#v-graphique #tfs button.on{background:var(--ac);color:var(--act)}
-#v-graphique .lay{grid-template-columns:minmax(0,1.85fr) minmax(280px,.85fr);gap:16px;align-items:start}
-#v-graphique .chart-workspace{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(460px,62vh);gap:0;padding:10px;overflow:hidden;background:#090c10;border-color:#242a33;box-shadow:0 18px 50px rgba(0,0,0,.22)}
-#v-graphique #chartTools{position:relative;inset:auto;grid-row:1;grid-column:1;display:flex;flex-direction:row;align-items:center;gap:6px;width:max-content;max-width:100%;overflow-x:auto;margin:0 0 8px;padding:6px;background:#141920;border:1px solid #303945;border-radius:12px;box-shadow:none}
-#v-graphique #chartTools button{width:38px;height:38px;flex:0 0 38px;border-radius:9px;background:#202833;border:1px solid #303945;color:#e8edf4;font-size:18px}
-#v-graphique #chartTools button.on{background:var(--ac);border-color:var(--ac);color:#06130d}
-#v-graphique #chartTools .ct-dock{background:#26313d;color:#c5d0dc}
-#v-graphique #chartTools .ct-clear{color:#fca5a5}
-#v-graphique #chartTools[data-dock="vertical"]{grid-column:1;grid-row:2;align-self:start;justify-self:start;flex-direction:column;width:48px;max-height:calc(100% - 12px);overflow-y:auto;margin:8px 0 0;padding:5px}
-#v-graphique #chartTools[data-dock="vertical"] button{width:36px;height:36px;flex-basis:36px}
-#v-graphique .chart-workspace:has(#chartTools[data-dock="vertical"]){grid-template-columns:48px minmax(0,1fr);grid-template-rows:minmax(460px,62vh)}
-#v-graphique .chart-workspace:has(#chartTools[data-dock="vertical"]) #ac{grid-column:2;grid-row:1;height:100%;min-height:460px}
-#v-graphique #ac{grid-column:1;grid-row:2;width:100%;height:100%;min-height:460px;max-height:720px}
-#v-graphique .zb{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 4px;color:var(--mu);font-size:12px}
-#v-graphique .zb .ib{width:34px;height:34px}
-#v-graphique .lg{display:flex;flex-wrap:wrap;gap:8px 16px;padding:10px 4px;border-top:1px solid var(--bd)}
-#v-graphique .lg label{display:inline-flex;align-items:center;gap:7px;font-size:12px;color:var(--mu)}
-#v-graphique .lg input{width:14px;min-height:14px;accent-color:var(--ac)}
-#v-graphique .rc{display:grid;gap:14px;position:sticky;top:86px}
-#v-graphique .rc>.cd:first-child{overflow:hidden}
-#v-graphique .rc .ch{background:var(--s2)}
-#v-graphique .rc .r{padding:13px 16px}
-#v-graphique .rc .nt{line-height:1.6}
-#v-graphique .indg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
-#v-graphique .indg>span{padding:10px;border:1px solid var(--bd);border-radius:10px;background:var(--s2);font-size:12px}
-#v-graphique .indg b{font-size:11px;color:var(--mu)}
-#v-graphique .hlp{margin-top:12px;padding:14px;border:1px solid var(--bd);border-radius:14px;color:var(--mu);font-size:13px}
-#v-graphique .hlp summary{cursor:pointer;color:var(--tx);font-weight:700}
-#v-graphique #iaC{margin-top:16px!important}
-#v-connexion .wrap{max-width:1120px;margin:28px auto;border:1px solid var(--bd);border-radius:22px;overflow:hidden;box-shadow:0 24px 80px rgba(0,0,0,.12)}
-#v-connexion .main{background:var(--bg)}
-.tab{padding-left:max(8px,env(safe-area-inset-left));padding-right:max(8px,env(safe-area-inset-right))}
-.tab a{min-height:54px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}
-@media(max-width:860px){
-#v-graphique .pg{padding:16px 12px 28px}
-#v-graphique .gh{grid-template-columns:auto minmax(0,1fr) auto auto auto;gap:7px}
-#v-graphique .gh .tag{grid-column:1/-1}
-#v-graphique .lay{display:flex;flex-direction:column;gap:12px}
-#v-graphique .lay>.chart-workspace{width:100%;order:0}
-#v-graphique .rc{position:static;width:100%;order:2}
-#v-graphique .chart-workspace{grid-template-rows:auto minmax(390px,58vh);padding:7px}
-#v-graphique #ac{min-height:390px}
-#v-graphique .chart-workspace:has(#chartTools[data-dock="vertical"]){grid-template-columns:44px minmax(0,1fr);grid-template-rows:minmax(390px,58vh)}
-#v-graphique #chartTools[data-dock="vertical"]{width:42px}
-#v-graphique #chartTools[data-dock="vertical"] button{width:32px;height:34px;flex-basis:34px}
-#v-graphique .chart-workspace:has(#chartTools[data-dock="vertical"]) #ac{min-height:390px}
-#v-graphique .indg{grid-template-columns:repeat(2,minmax(0,1fr))}
-#v-connexion .wrap{margin:0;border:0;border-radius:0;min-height:100dvh}
-#v-connexion .side{display:none}
-#v-connexion .m-logo{display:flex}
-#v-connexion .main{padding:28px 20px 90px}
-}
-@media(max-width:420px){
-#v-analyse .hbs{grid-template-columns:1fr}
-#v-analyse .hbs .btn{width:100%}
-#v-graphique .gt span{font-size:11px}
-#v-graphique .gh .ib{width:34px;height:34px}
-#v-graphique .chart-workspace{grid-template-rows:auto minmax(360px,55vh)}
-#v-graphique #ac{min-height:360px}
-#v-graphique .chart-workspace:has(#chartTools[data-dock="vertical"]){grid-template-rows:minmax(360px,55vh)}
-#v-graphique .chart-workspace:has(#chartTools[data-dock="vertical"]) #ac{min-height:360px}
-}
-
-/* LUMO — responsive trading terminal (mobile chart / desktop pro) */
-:root{color-scheme:dark}
-#v-graphique .pg{max-width:1680px;padding-top:18px;padding-bottom:42px}
-#v-graphique .lay{grid-template-columns:minmax(0,1fr) minmax(300px,360px);gap:16px;align-items:start}
-#v-graphique .chart-workspace{position:relative;min-width:0;overflow:hidden;background:#080d12;border:1px solid #1d2932;border-radius:16px}
-#v-graphique #ac{height:clamp(430px,58vh,760px);min-height:430px;background:#080d12}
-#v-graphique .rc{position:sticky;top:86px;gap:12px}
-#v-graphique .rc>.cd{background:#0d141b;border-color:#1d2932;border-radius:14px}
-#v-graphique .rc .ch,#v-graphique .rc .r,#v-graphique .rc .nt{border-color:#1d2932}
-#v-graphique .chart-tools{z-index:4}
-#v-graphique .chart-tools button{min-width:38px;min-height:38px}
-#v-graphique .qt{background:#0d141b;border-color:#1d2932;color:#9aa8b5}
-#v-graphique .st,#v-graphique .zb,#v-graphique .lg{background:#0d141b;border-color:#1d2932}
-#v-graphique .indg span{background:#111a22;border-color:#25313b;color:#aab5c0}
-#v-graphique .gh #chartExpand{background:var(--ac);color:#04130c;border-color:var(--ac);width:42px;height:42px;font-size:19px}
-@media(min-width:861px){
- #v-graphique .pg{padding-left:28px;padding-right:28px}
- #v-graphique .chart-tools[data-dock="vertical"]{position:absolute;left:10px;top:14px;display:flex;flex-direction:column;max-height:calc(100% - 28px);overflow:auto;background:rgba(5,10,15,.94);border:1px solid #26343e;border-radius:12px;padding:6px;backdrop-filter:blur(12px)}
- #v-graphique .chart-tools[data-dock="horizontal"]{display:flex;flex-direction:row;overflow-x:auto;background:#0d141b;border-bottom:1px solid #1d2932;padding:7px}
-}
-@media(max-width:699px){
- body{padding-bottom:calc(66px + env(safe-area-inset-bottom,0px))}
- #v-graphique .pg{width:100%;padding:12px 10px 24px}
- #v-graphique .gh{grid-template-columns:minmax(0,1fr) auto auto;gap:8px;padding-bottom:10px}
- #v-graphique .gh .tag{grid-column:1/-1}
- #v-graphique .gt b{font-size:26px}
- #v-graphique .qt{margin:8px 0;font-size:11px}
- #v-graphique .st{min-width:0;overflow-x:auto;flex:none;width:100%}
- #v-graphique .st button{min-width:43px}
- #v-graphique .lay{display:flex;flex-direction:column;gap:10px;margin-top:8px}
- #v-graphique .chart-workspace{width:100%;border-radius:12px}
- #v-graphique #ac{height:clamp(360px,57vh,560px);min-height:360px}
- #v-graphique .chart-tools[data-dock="horizontal"]{display:flex;position:relative;top:auto;left:auto;max-width:100%;overflow-x:auto;white-space:nowrap;border-radius:0;padding:7px;gap:5px}
- #v-graphique .chart-tools[data-dock="vertical"]{position:absolute;z-index:5;left:7px;top:8px;bottom:8px;display:flex;flex-direction:column;max-height:calc(100% - 16px);overflow-y:auto;background:rgba(5,10,15,.95);border:1px solid #26343e;border-radius:11px;padding:5px}
- #v-graphique .chart-tools button{flex:none;min-width:36px;min-height:36px}
- #v-graphique .rc{position:static;width:100%;grid-template-columns:1fr}
- #v-graphique .rc>.cd{width:100%}
- #v-graphique .zb{font-size:11px;gap:6px;flex-wrap:wrap}
- #v-graphique .lg{gap:12px}
- #v-graphique #iaC{margin-top:10px}
- .tab{display:flex;justify-content:space-around;gap:2px}
- .tab a{flex:1;min-width:0}
-}
-@media(max-width:420px){#v-graphique .gh .ib{width:34px;height:34px}#v-graphique #ac{height:390px}.tab a{font-size:10px}}
-
-
-@media(min-width:700px) and (max-width:860px){
- body{padding-bottom:0}
- header .nv{display:flex}
- .tab{display:none!important}
- #v-graphique .pg{max-width:1680px;padding:18px 20px 36px}
- #v-graphique .lay{display:grid;grid-template-columns:minmax(0,1fr) minmax(270px,320px);gap:12px}
- #v-graphique #ac{height:clamp(420px,56vh,620px);min-height:420px}
- #v-graphique .rc{position:sticky;top:72px}
- #v-graphique .chart-tools[data-dock="vertical"]{position:absolute;left:8px;top:8px;display:flex;flex-direction:column;max-height:calc(100% - 16px);overflow:auto;background:rgba(5,10,15,.95);border:1px solid #26343e;border-radius:11px;padding:5px}
- #v-graphique .chart-tools[data-dock="horizontal"]{display:flex;flex-direction:row;overflow-x:auto}
-}
-
-/* LUMO ANALYSES — professional chart canvas and responsive terminal */
-#v-graphique .pg{max-width:1740px;padding:20px clamp(12px,2vw,30px) 46px}
-#v-graphique .gh{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 0 14px}
-#v-graphique .gt{display:flex;align-items:baseline;gap:12px;flex:1;min-width:160px}
-#v-graphique .gt b{font-size:clamp(25px,3vw,36px);font-weight:850;letter-spacing:-.05em}
-#v-graphique .gt span{font-size:12px;color:#91a0ad}
-#v-graphique .gh .tag{margin-left:auto}
-#v-graphique .qt{margin:7px 0 12px;padding:7px 10px;background:#0d141b;border:1px solid #202c36;border-radius:9px;color:#9aabb8;font-size:11px}
-#v-graphique #tfs{display:flex;gap:4px;overflow-x:auto;white-space:nowrap;padding:6px;margin:0 0 12px;background:#0d141b;border:1px solid #202c36;border-radius:11px}
-#v-graphique #tfs button{min-width:42px;padding:9px 12px;border:0;border-radius:7px;background:transparent;color:#9aa8b5;font-weight:750}
-#v-graphique #tfs button.on{background:#26d49a;color:#06150f}
-#v-graphique .lay{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,350px);gap:16px;align-items:start}
-#v-graphique .chart-workspace{position:relative;display:flex;flex-direction:column;min-width:0;overflow:hidden;border:1px solid #202c36;border-radius:15px;background:#080d12;box-shadow:0 18px 55px #0005}
-#v-graphique #chartTools{position:relative;z-index:5;display:flex;align-items:center;gap:6px;flex:none;max-width:100%;overflow:auto;padding:8px;background:#101820;border:0;border-bottom:1px solid #202c36;border-radius:0;box-shadow:none}
-#v-graphique #chartTools button{width:38px;height:38px;flex:0 0 38px;border:1px solid #26343e;border-radius:9px;background:#17232d;color:#dce5ed;font-size:18px}
-#v-graphique #chartTools button.on{background:#26d49a;border-color:#26d49a;color:#06150f}
-#v-graphique #chartTools .ct-dock{background:#23313c;color:#c3d0d9}
-#v-graphique #chartTools .ct-clear{color:#ff7584;margin-left:auto}
-#v-graphique #ac{display:block;width:100%;height:clamp(470px,64vh,790px);min-height:470px;touch-action:none;cursor:crosshair}
-#v-graphique .chart-workspace:has(#chartTools[data-dock="vertical"]){display:grid;grid-template-columns:54px minmax(0,1fr);grid-template-rows:auto minmax(470px,1fr)}
-#v-graphique .chart-workspace:has(#chartTools[data-dock="vertical"]) #chartTools{grid-column:1;grid-row:1/3;flex-direction:column;align-items:center;overflow-x:hidden;overflow-y:auto;padding:8px 6px;border-right:1px solid #202c36;border-bottom:0}
-#v-graphique .chart-workspace:has(#chartTools[data-dock="vertical"]) #chartTools .ct-clear{margin:5px 0 0}
-#v-graphique .chart-workspace:has(#chartTools[data-dock="vertical"]) #ac{grid-column:2;grid-row:1/3;height:100%;min-height:470px}
-#v-graphique .zb{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;background:#0c131a;color:#91a0ad;font-size:12px}
-#v-graphique .lg{display:flex;flex-wrap:wrap;gap:9px 16px;padding:10px 13px;background:#0c131a;border-top:1px solid #202c36}
-#v-graphique .lg label{display:inline-flex;align-items:center;gap:6px;color:#aebbc6;font-size:12px}
-#v-graphique .lg input{accent-color:#26d49a}
-#v-graphique .rc{display:grid;gap:12px;position:sticky;top:14px}
-#v-graphique .rc>.cd{overflow:hidden;border:1px solid #202c36;border-radius:14px;background:#0d141b}
-#v-graphique .rc .ch{padding:14px 16px;background:#121d26;border-bottom:1px solid #202c36}
-#v-graphique .rc .r{padding:12px 16px;border-bottom:1px solid #1b2730}
-#v-graphique .rc .nt{padding:12px 16px;line-height:1.55}
-#v-graphique .indg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
-#v-graphique .indg>span{padding:11px;border:1px solid #22303a;border-radius:10px;background:#111b24;font-size:12px}
-#v-graphique #iaC{border:1px solid #202c36;border-radius:14px;overflow:hidden}
-@media(max-width:1050px){#v-graphique .lay{grid-template-columns:minmax(0,1fr) 290px;gap:12px}}
-@media(max-width:760px){
- #v-graphique .pg{padding:12px 9px 24px}
- #v-graphique .lay{display:flex;flex-direction:column;gap:12px}
- #v-graphique .lay>.chart-workspace{width:100%;order:0}
- #v-graphique .rc{position:static;width:100%;order:1}
- #v-graphique #ac{height:clamp(430px,61vh,650px);min-height:430px}
- #v-graphique .chart-workspace:has(#chartTools[data-dock="vertical"]){grid-template-columns:48px minmax(0,1fr);grid-template-rows:minmax(430px,1fr)}
- #v-graphique .chart-workspace:has(#chartTools[data-dock="vertical"]) #chartTools{grid-column:1;grid-row:1;max-height:100%;padding:6px 4px}
- #v-graphique .chart-workspace:has(#chartTools[data-dock="vertical"]) #chartTools button{width:36px;height:36px;flex-basis:36px}
- #v-graphique .chart-workspace:has(#chartTools[data-dock="vertical"]) #ac{grid-column:2;grid-row:1;height:100%;min-height:430px}
- #v-graphique .zb{font-size:11px;flex-wrap:wrap}
- #v-graphique .gh{gap:7px}
- #v-graphique .gh .tag{margin-left:0}
-}
-@media(max-width:390px){#v-graphique #ac{height:440px;min-height:440px}#v-graphique .gt b{font-size:25px}#v-graphique #chartTools button{width:35px;height:35px;flex-basis:35px}}
-
-
-/* LUMO — immersive chart workspace: chart-first mobile layout */
-body.lumo-chart-full{overflow:hidden!important;height:100dvh!important}
-body.lumo-chart-full>header,body.lumo-chart-full>#nv,body.lumo-chart-full>footer,body.lumo-chart-full>#tab{display:none!important}
-body.lumo-chart-full #v-graphique{display:block!important;position:fixed!important;inset:0!important;z-index:99999!important;overflow:hidden!important;background:#070b10!important;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)!important;height:100dvh!important}
-body.lumo-chart-full #v-graphique>.w.pg{box-sizing:border-box;display:flex!important;flex-direction:column!important;gap:6px!important;width:100%!important;height:100%!important;max-width:none!important;margin:0!important;padding:6px 6px calc(6px + env(safe-area-inset-bottom))!important;overflow:hidden!important}
-body.lumo-chart-full #v-graphique .gh{display:flex!important;align-items:center;flex:0 0 42px!important;min-height:42px!important;padding:0 4px!important;margin:0!important;background:#070b10!important}
-body.lumo-chart-full #v-graphique .gh>a,body.lumo-chart-full #v-graphique .gh>#fs,body.lumo-chart-full #v-graphique .gh>#rf,body.lumo-chart-full #v-graphique .gh>.tag,body.lumo-chart-full #v-graphique .qt{display:none!important}
-body.lumo-chart-full #v-graphique .gt{min-width:0!important;gap:9px!important}
-body.lumo-chart-full #v-graphique .gt b{font-size:21px!important}
-body.lumo-chart-full #v-graphique .gt span{font-size:12px!important}
-body.lumo-chart-full #v-graphique #chartExpand{display:inline-flex!important;margin-left:auto!important;width:38px!important;height:38px!important}
-body.lumo-chart-full #v-graphique #tfs{display:flex!important;flex:0 0 40px!important;min-height:40px!important;margin:0!important;padding:3px!important;overflow-x:auto!important;border-radius:8px!important}
-body.lumo-chart-full #v-graphique #tfs button{padding:7px 11px!important;min-width:40px!important}
-body.lumo-chart-full #v-graphique .lay{display:flex!important;flex:1 1 auto!important;min-height:0!important;height:auto!important;margin:0!important;gap:0!important;overflow:hidden!important}
-body.lumo-chart-full #v-graphique .lay>.chart-workspace{display:flex!important;position:relative!important;flex:1 1 auto!important;width:100%!important;min-width:0!important;min-height:0!important;height:100%!important;margin:0!important;padding:0!important;border:1px solid #1d2933!important;border-radius:8px!important;overflow:hidden!important;box-shadow:none!important}
-body.lumo-chart-full #v-graphique .lay>.rc,body.lumo-chart-full #v-graphique .zb,body.lumo-chart-full #v-graphique .lg,body.lumo-chart-full #v-graphique .lay .indg,body.lumo-chart-full #v-graphique .lay .hlp,body.lumo-chart-full #v-graphique #iaC,body.lumo-chart-full #v-graphique>.pg>p{display:none!important}
-body.lumo-chart-full #v-graphique #chartTools{position:absolute!important;z-index:8!important;top:7px!important;left:7px!important;right:auto!important;max-width:calc(100% - 14px)!important;width:max-content!important;min-height:42px!important;padding:4px!important;border:1px solid #26343e!important;border-radius:10px!important;background:rgba(8,14,20,.94)!important;backdrop-filter:blur(8px)!important}
-body.lumo-chart-full #v-graphique #chartTools button{width:36px!important;height:36px!important;flex-basis:36px!important}
-body.lumo-chart-full #v-graphique #chartTools[data-dock="vertical"]{position:absolute!important;top:7px!important;left:7px!important;right:auto!important;bottom:7px!important;max-height:none!important;width:44px!important;max-width:44px!important;flex-direction:column!important;overflow-x:hidden!important;overflow-y:auto!important}
-body.lumo-chart-full #v-graphique .chart-workspace:has(#chartTools[data-dock="vertical"]){display:block!important}
-body.lumo-chart-full #v-graphique #ac{display:block!important;flex:1 1 auto!important;width:100%!important;height:100%!important;min-height:0!important;max-height:none!important;touch-action:none!important}
-@media(max-width:760px){
- body.lumo-chart-full #v-graphique>.w.pg{padding:5px 4px calc(5px + env(safe-area-inset-bottom))!important}
- body.lumo-chart-full #v-graphique .gh{flex-basis:36px!important;min-height:36px!important}
- body.lumo-chart-full #v-graphique #tfs{flex-basis:38px!important;min-height:38px!important}
- body.lumo-chart-full #v-graphique #chartTools button{width:34px!important;height:34px!important;flex-basis:34px!important}
- body.lumo-chart-full #v-graphique #chartTools[data-dock="vertical"]{width:42px!important;max-width:42px!important}
-}
-
 </style>
 </head>
 <body class="wait">
 <header><div class="w hb">
   <a class="logo" href="#accueil"><svg viewBox="0 0 24 24"><path d="M7 4v15h11"/><circle cx="17" cy="6" r="1.5"/></svg>Lumo</a>
-  <nav class="nv" id="nv"><a href="#accueil" data-v="accueil">Accueil</a><a href="#analyse" data-v="analyse">Analyses</a><a href="#outils" data-v="outils">Outils</a><a href="#profil" data-v="profil">Profil</a></nav>
+  <nav class="nv" id="nv"><a href="#accueil" data-v="accueil">Accueil</a><a href="#analyse" data-v="analyse">Analyses</a><a href="#cours" data-v="cours">Cours</a><a href="#outils" data-v="outils">Outils</a><a href="#profil" data-v="profil">Profil</a></nav>
   <div class="hr"><button class="ib" id="th" type="button" aria-label="Thème">◐</button><a class="btn p" id="authBtn" href="#connexion">Commencer</a></div>
 </div></header>
 <div class="tk"><div id="tkr"></div></div>
@@ -714,9 +301,9 @@ body.lumo-chart-full #v-graphique #ac{display:block!important;flex:1 1 auto!impo
 <section class="v on" id="v-accueil">
   <div class="hero"><div class="w">
     <span class="bdg"><i></i>Bêta · données crypto en direct via Binance</span>
-    <h1>Analysez le marché crypto avec <em>plus de méthode</em>.</h1>
-    <p class="lead">Suivez les principales cryptomonnaies, étudiez les graphiques et préparez vos décisions avec des outils clairs. Les données de marché proviennent de Binance.</p>
-    <div class="cta"><a class="btn p" href="#analyse">Lancer une analyse →</a></div>
+    <h1>Des analyses de trading <em>claires</em>, pensées pour l’Afrique.</h1>
+    <p class="lead">Choisissez une crypto spot prise en charge, une timeframe, et consultez un scénario éducatif avec entrée, stop loss et objectifs. Les données Forex seront ajoutées après connexion d’une source dédiée.</p>
+    <div class="cta"><a class="btn p" href="#analyse">Lancer une analyse →</a><a class="btn" href="#cours">Voir les mini-cours</a></div>
     <div class="term">
       <div class="tb"><i></i><i></i><i></i><span class="mono" id="hl">BTC · 5m · chargement des données Binance</span><b class="mono" id="hp"></b></div>
       <canvas id="hc"></canvas>
@@ -734,8 +321,8 @@ body.lumo-chart-full #v-graphique #ac{display:block!important;flex:1 1 auto!impo
     <h2>Tout ce qu’il faut pour analyser, rien de superflu.</h2>
     <p class="sub">Un outil simple et rapide, conçu pour les débutants et les traders intermédiaires.</p>
     <div class="gr">
-      <div class="fc rv"><small class="mono">01</small><h3>Marché crypto Spot</h3><p>Suivez les principales cryptomonnaies prises en charge.</p></div>
-      <div class="fc rv"><small class="mono">02</small><h3>Plusieurs timeframes</h3><p>Changez d’horizon pour observer les tendances du marché.</p></div>
+      <div class="fc rv"><small class="mono">01</small><h3>Spot et Forex</h3><p>Cryptos du marché spot, paires de devises majeures et or.</p></div>
+      <div class="fc rv"><small class="mono">02</small><h3>7 timeframes</h3><p>De 1 minute à 1 jour, pour le scalping comme pour le swing.</p></div>
       <div class="fc rv"><small class="mono">03</small><h3>Plan clair</h3><p>Entrée, stop loss et trois objectifs, présentés comme un scénario éducatif.</p></div>
       <div class="fc rv"><small class="mono">04</small><h3>Zones FVG, OB, imbalance</h3><p>Les zones importantes sont tracées automatiquement sur le graphique.</p></div>
       <div class="fc rv"><small class="mono">05</small><h3>Notifications de mouvement</h3><p>Soyez prévenu quand une crypto bouge d’environ 1 % ou 2 %.</p></div>
@@ -787,13 +374,13 @@ body.lumo-chart-full #v-graphique #ac{display:block!important;flex:1 1 auto!impo
 </div></section>
 
 <section class="v" id="v-graphique"><div class="w pg">
-  <div class="gh"><a class="btn" href="#analyse" style="padding:8px 12px">← Liste</a><div class="gt"><b id="nm">BTC</b><span id="tl" class="mono">1h</span></div><button class="ib" id="fs" type="button" aria-label="Favori">☆</button><button class="ib" id="rf" type="button" aria-label="Actualiser">↻</button><button class="ib" id="chartExpand" type="button" aria-label="Plein écran" title="Agrandir le graphique">⛶</button><span class="tag up" id="bi">Scénario haussier</span></div>
+  <div class="gh"><a class="btn" href="#analyse" style="padding:8px 12px">← Liste</a><div class="gt"><b id="nm">BTC</b><span id="tl" class="mono">1h</span></div><button class="ib" id="fs" type="button" aria-label="Favori">☆</button><button class="ib" id="rf" type="button" aria-label="Actualiser">↻</button><span class="tag up" id="bi">Scénario haussier</span></div>
   <input type="hidden" id="as" value="BTC">
   <div class="qt mono" id="qt" style="margin-top:12px"></div>
   <div class="st" id="tfs" style="margin-bottom:12px;min-width:0"></div>
-  <div class="cd" id="lim" style="display:none;padding:22px;margin-top:18px"><b style="font-size:17px">Limite atteinte pour aujourd’hui</b><p style="color:var(--mu);margin:8px 0">L’essai gratuit permet 2 analyses différentes par jour (un actif + une timeframe). Revenez demain. Les formules payantes seront proposées uniquement lorsque les paiements seront opérationnels.</p><p style="color:var(--mu);margin:0 0 12px;font-size:13px">Analyses du jour : <span id="limL" class="mono"></span>. Vous pouvez les rouvrir gratuitement.</p><a class="btn p" href="#profil" style="display:inline-flex">Voir les informations sur les formules</a></div>
+  <div class="cd" id="lim" style="display:none;padding:22px;margin-top:18px"><b style="font-size:17px">Limite atteinte pour aujourd’hui</b><p style="color:var(--mu);margin:8px 0">L’essai gratuit permet 2 analyses différentes par jour (un actif + une timeframe). Revenez demain, ou passez à Pro pour des analyses illimitées.</p><p style="color:var(--mu);margin:0 0 12px;font-size:13px">Analyses du jour : <span id="limL" class="mono"></span>. Vous pouvez les rouvrir gratuitement.</p><a class="btn p" href="#profil" style="display:inline-flex">Voir les offres Pro</a></div>
   <div class="lay" id="lay">
-    <div class="cd chart-workspace"><div class="chart-tools" id="chartTools" data-dock="horizontal" aria-label="Outils de dessin du graphique"><button type="button" class="ct-dock" id="ctDock" title="Basculer horizontal / vertical">↕</button><button type="button" class="ct-tool on" data-draw="cursor" title="Curseur">↖</button><button type="button" class="ct-tool" data-draw="hline" title="Ligne horizontale">━</button><button type="button" class="ct-tool" data-draw="vline" title="Ligne verticale">┃</button><button type="button" class="ct-tool" data-draw="trend" title="Ligne de tendance">／</button><button type="button" class="ct-tool" data-draw="rect" title="Rectangle">▱</button><button type="button" class="ct-clear" id="ctClear" title="Effacer les dessins">⌫</button></div><canvas id="ac"></canvas></div>
+    <div class="cd"><canvas id="ac"></canvas>
       <div class="zb"><span>← Glissez pour voir le passé · pincez pour zoomer</span><span><button class="ib" id="zo" type="button" aria-label="Dézoomer">−</button> <button class="ib" id="zi" type="button" aria-label="Zoomer">+</button> <button class="ib" id="zr" type="button" aria-label="Dernières bougies">⇥</button></span></div>
       <div class="lg"><label><input type="checkbox" id="tgF" checked><i style="background:var(--up)"></i>FVG</label><label><input type="checkbox" id="tgO" checked><i style="background:#6366f1"></i>OB</label><label><input type="checkbox" id="tgI" checked><i style="background:#f59e0b"></i>Imbalance</label></div>
       <div class="lg"><label><input type="checkbox" id="tgE20" checked><i style="background:#eab308"></i>EMA 20</label><label><input type="checkbox" id="tgE50"><i style="background:#06b6d4"></i>EMA 50</label></div>
@@ -858,7 +445,6 @@ body.lumo-chart-full #v-graphique #ac{display:block!important;flex:1 1 auto!impo
     <a class="cd plc" href="#outils-calendrier"><b>Calendrier économique</b><span>Accès à un calendrier externe vérifiable</span></a>
     <a class="cd plc" href="#outils-pro"><b>Suite professionnelle</b><span>Order Book, Futures, Paper Trading, portefeuille et comparaison</span></a>
   </div>
-  <div class="toolgroup"><span>01 · PRÉPARER UNE OPÉRATION</span><h2>Gestion du risque</h2><p>Calculez votre exposition avant de prendre une position.</p></div>
   <div class="cd fm" id="outils-risque" style="margin-bottom:14px">
     <h3>1. Calculateur de risque et taille de position</h3>
     <div><label for="rkCapital">Capital (USD)</label><input id="rkCapital" type="number" min="0" step="any" value="1000"></div>
@@ -869,7 +455,6 @@ body.lumo-chart-full #v-graphique #ac{display:block!important;flex:1 1 auto!impo
     <button class="btn p" id="rkCalc" type="button" style="grid-column:1/-1">Calculer mon risque</button>
     <div class="res" id="rkResult" style="grid-column:1/-1">Entrez vos valeurs pour calculer la taille de position.</div>
   </div>
-  <div class="toolgroup"><span>02 · LIRE LE MARCHÉ</span><h2>Analyse et niveaux</h2><p>Repérez les mouvements, les zones et les configurations possibles.</p></div>
   <div class="cd" id="outils-scanner" style="padding:16px;margin-bottom:14px">
     <div class="ch"><b>2. Scanner de marché crypto</b><button class="btn" id="mkRefresh" type="button">Actualiser</button></div>
     <p style="color:var(--mu);font-size:13px">Classement des marchés Binance Spot selon la variation sur 24 h. Le volume est exprimé en USDT.</p>
@@ -889,7 +474,6 @@ body.lumo-chart-full #v-graphique #ac{display:block!important;flex:1 1 auto!impo
     <div id="fbResult" style="grid-column:1/-1"></div>
     <p style="grid-column:1/-1;color:var(--mu);font-size:12px;margin:0">Les niveaux horizontaux sont conservés sur cet appareil et dessinés sur le graphique de l'actif correspondant. Le tracé libre de lignes obliques n'est pas encore intégré.</p>
   </div>
-  <div class="toolgroup"><span>03 · SUIVRE SES POSITIONS</span><h2>Suivi et progression</h2><p>Gardez une trace de vos alertes, trades et tests historiques.</p></div>
   <div class="cd fm" id="outils-alertes" style="margin-bottom:14px">
     <h3>4. Alertes de prix</h3>
     <div><label for="alAsset">Crypto</label><select id="alAsset"><option>BTC</option><option>ETH</option><option>BNB</option><option>SOL</option><option>XRP</option></select></div>
@@ -941,7 +525,12 @@ body.lumo-chart-full #v-graphique #ac{display:block!important;flex:1 1 auto!impo
   </div>
 </div></section>
 
-
+<section class="v" id="v-cours"><div class="w pg">
+  <h1>Mini-cours pour débutants</h1><p style="color:var(--mu);margin:0">8 leçons courtes pour bien démarrer. Chaque leçon se valide avec une petite question.</p>
+  <div class="cd" style="padding:14px 16px;margin-top:16px"><div style="display:flex;justify-content:space-between;font-size:13px;color:var(--mu)"><span id="cpT">0/8 leçons</span><span id="cpH"></span></div><div class="pb"><i id="cpB"></i></div></div>
+  <div id="cL"></div>
+  <p style="font-size:12px;color:var(--mu);margin-top:16px">Contenu éducatif. Ce n’est pas un conseil en investissement et il ne garantit aucun gain.</p>
+</div></section>
 
 <section class="v" id="v-scanner"><div class="w pg">
   <h1>Scanner d’arnaques</h1><p style="color:var(--mu);margin:0">Trois façons de vérifier une offre, un groupe ou une crypto avant d’y mettre de l’argent. Ces outils signalent des risques : ils ne garantissent rien.</p>
@@ -986,7 +575,7 @@ body.lumo-chart-full #v-graphique #ac{display:block!important;flex:1 1 auto!impo
   <h2>8. Responsabilité</h2><p>Dans les limites permises par la loi, Lumo n’est pas responsable des pertes financières liées à l’utilisation du service, ni des interruptions ou erreurs de données.</p>
   <h2>9. Modifications</h2><p>Ces conditions peuvent évoluer. La date de mise à jour est indiquée en haut de cette page.</p>
   <h2>10. Communauté</h2><p>Vous êtes responsable de ce que vous publiez. Les messages contenant des liens, des numéros de téléphone, des promesses de gains ou des tentatives d’arnaque sont interdits et peuvent être supprimés. Lumo peut supprimer tout message et suspendre un compte.</p>
-  <h2>11. Contact</h2><p>Le canal officiel de support sera publié avant l’ouverture commerciale du service.</p>
+  <h2>11. Contact</h2><p>Support : [e-mail ou WhatsApp à compléter].</p>
 </div></section>
 
 <section class="v" id="v-confidentialite"><div class="w pg leg">
@@ -999,7 +588,7 @@ body.lumo-chart-full #v-graphique #ac{display:block!important;flex:1 1 auto!impo
   <h2>5. Durée</h2><p>Vos données sont conservées tant que votre compte existe. Les messages que vous publiez dans la communauté affichent votre nom ou pseudo aux autres membres. Vous pouvez demander sa suppression.</p>
   <h2>6. Vos droits</h2><p>Vous pouvez demander l’accès, la correction ou la suppression de vos données en nous contactant.</p>
   <h2>7. Sécurité</h2><p>Nous appliquons des mesures raisonnables pour protéger vos données, mais aucun service en ligne n’est totalement sans risque.</p>
-  <h2>8. Contact</h2><p>Le canal officiel de contact sera publié avant l’ouverture commerciale du service.</p>
+  <h2>8. Contact</h2><p>[e-mail ou WhatsApp à compléter].</p>
 </div></section>
 
 <section class="v" id="v-connexion">
@@ -1068,18 +657,18 @@ body.lumo-chart-full #v-graphique #ac{display:block!important;flex:1 1 auto!impo
 
 <footer><div class="w">Information éducative, pas un conseil en investissement. Le trading comporte des risques de perte. Aucun gain n’est garanti.<br><a href="#conditions" style="text-decoration:underline">Conditions d’utilisation</a> · <a href="#confidentialite" style="text-decoration:underline">Confidentialité</a><br>© 2026 Lumo</div></footer>
 <div class="toast" id="toast" role="status"></div>
-<nav class="tab" id="tab" aria-label="Navigation principale">
+<nav class="tab" id="tab">
   <a href="#accueil" data-v="accueil"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4z"/></svg>Accueil</a>
-  <a href="#scanner" data-v="scanner"><svg viewBox="0 0 24 24"><path d="M4 19V5m0 14h16M7 15l3-4 3 2 5-7"/></svg>Scanner</a>
+  <a href="#cours" data-v="cours"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2zM4 19a2 2 0 012-2h13"/></svg>Cours</a>
   <a href="#analyse" data-v="analyse" class="mid"><i><svg viewBox="0 0 24 24"><path d="M4 18l5-6 4 3 7-9M16 6h4v4"/></svg></i>Analyses</a>
-  <a href="#outils-journal" data-v="outils"><svg viewBox="0 0 24 24"><path d="M6 4h12v16H6zM9 8h6M9 12h6M9 16h4"/></svg>Journal</a>
+  <a href="#plus" data-v="plus"><svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>Plus</a>
   <a href="#profil" data-v="profil"><svg viewBox="0 0 24 24"><path d="M12 4a4 4 0 100 8 4 4 0 000-8zM4 21c1-4 4-6 8-6s7 2 8 6"/></svg>Profil</a>
 </nav>
 
 <script>
 function $(i){return document.getElementById(i)}
 function css(v){return getComputedStyle(document.documentElement).getPropertyValue(v).trim()}
-var TF=["1m","5m","15m","30m","1h","4h","1j"],tf="1h",V=["accueil","analyse","connexion","conditions","confidentialite","favoris","plus","marches","scanner","glossaire","profil","graphique","actualites","fil","outils"],PLUSV=["plus","outils","favoris","marches","scanner","glossaire","actualites","fil"];
+var TF=["1m","5m","15m","30m","1h","4h","1j"],tf="1h",V=["accueil","analyse","connexion","conditions","confidentialite","favoris","plus","cours","marches","scanner","glossaire","profil","graphique","actualites","fil","outils"],PLUSV=["plus","outils","favoris","marches","scanner","glossaire","actualites","fil"];
 function fmt(a,v){var d=a==="USD/JPY"?2:(a.indexOf("/")>0&&a!=="XAU/USD"?4:(v<0.0001?8:v<0.01?6:v<1?5:(v<10000?2:0)));return Number(v).toFixed(d)}
 var LD=null;function draw(cv,c,lines,a){if(cv.id==="ac")LD=[c,lines,a];
   var off=cv.getAttribute("data-off"),d=off?2:(window.devicePixelRatio||1),w=off?480:cv.clientWidth,h=off?260:cv.clientHeight;if(!w)return;cv.width=w*d;cv.height=h*d;var x=cv.getContext("2d");x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,w,h);
@@ -1096,7 +685,7 @@ var HOSTS=["https://api.binance.com","https://data-api.binance.vision"],
 SYM={BTC:"BTCUSDT",ETH:"ETHUSDT",SOL:"SOLUSDT",BNB:"BNBUSDT",XRP:"XRPUSDT"},CRYPTO={BTC:1,ETH:1,SOL:1,BNB:1,XRP:1},IV={"1m":"1m","5m":"5m","15m":"15m","30m":"30m","1h":"1h","4h":"4h","1j":"1d"};
 function apiGet(p){var i=0;function go(){if(i>=HOSTS.length)return Promise.reject(new Error("api"));var h=HOSTS[i++],ctl=new AbortController(),to=setTimeout(function(){ctl.abort()},7000);
   return fetch(h+p,{signal:ctl.signal}).then(function(r){clearTimeout(to);if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}).catch(function(){clearTimeout(to);return go()})}return go()}
-function getKlines(a,t,n){if(!SYM[a])return Promise.reject(new Error("market-unavailable"));return apiGet("/api/v3/klines?symbol="+SYM[a]+"&interval="+IV[t]+"&limit="+n).then(function(r){if(!Array.isArray(r)||!r.length)throw new Error("empty-market-data");return r.map(function(k){var z=[+k[1],+k[2],+k[3],+k[4]];z.time=+k[0];z.volume=+k[5];return z})})}
+function getKlines(a,t,n){if(!SYM[a])return Promise.reject(new Error("market-unavailable"));return apiGet("/api/v3/klines?symbol="+SYM[a]+"&interval="+IV[t]+"&limit="+n).then(function(r){if(!Array.isArray(r)||!r.length)throw new Error("empty-market-data");return r.map(function(k){return[+k[1],+k[2],+k[3],+k[4]]})})}
 /* ticker */
 var tkd=[{s:"BTC",p:null,c:null,x:"BTCUSDT"},{s:"ETH",p:null,c:null,x:"ETHUSDT"},{s:"SOL",p:null,c:null,x:"SOLUSDT"},{s:"BNB",p:null,c:null,x:"BNBUSDT"},{s:"XRP",p:null,c:null,x:"XRPUSDT"}];
 function nf(v){return v.toLocaleString("fr-FR",{maximumFractionDigits:v<2?4:(v<1000?2:0)})}
@@ -1151,77 +740,22 @@ function emaSeries(values,period){var out=[],k=2/(period+1),v=null;values.forEac
 function rsiValue(closes,period){if(closes.length<=period)return null;var gain=0,loss=0;for(var i=1;i<=period;i++){var d=closes[i]-closes[i-1];if(d>0)gain+=d;else loss-=d}gain/=period;loss/=period;for(var j=period+1;j<closes.length;j++){var z=closes[j]-closes[j-1];gain=(gain*(period-1)+Math.max(0,z))/period;loss=(loss*(period-1)+Math.max(0,-z))/period}return loss===0?100:100-100/(1+gain/loss)}
 function indicatorStats(c,a){var closes=c.map(function(k){return k[3]}),e20=emaSeries(closes,20),e50=emaSeries(closes,50),fast=emaSeries(closes,12),slow=emaSeries(closes,26),macd=fast.map(function(v,i){return v==null||slow[i]==null?null:v-slow[i]}),sig=emaSeries(macd.filter(function(v){return v!=null}),9),m=macd.filter(function(v){return v!=null}),hist=m.length&&sig.length?m[m.length-1]-sig[sig.length-1]:null,trs=[];for(var i=1;i<c.length;i++){var prev=c[i-1][3];trs.push(Math.max(c[i][1]-c[i][2],Math.abs(c[i][1]-prev),Math.abs(c[i][2]-prev)))}var atr=trs.slice(-14).reduce(function(x,y){return x+y},0)/Math.max(1,Math.min(14,trs.length));return{rsi:rsiValue(closes,14),ema20:e20[e20.length-1],ema50:e50[e50.length-1],macd:hist,atr:atr}}
 function showIndicators(c,a){var z=indicatorStats(c,a);$("indStats").innerHTML=[['RSI 14',z.rsi==null?'—':z.rsi.toFixed(1)],['MACD hist.',z.macd==null?'—':fmt(a,z.macd)],['ATR 14',fmt(a,z.atr)],['EMA 20',fmt(a,z.ema20)],['EMA 50',fmt(a,z.ema50)]].map(function(q){return'<span><b>'+q[0]+'</b><br><span class="mono">'+q[1]+'</span></span>'}).join('')}
-var chartCrosshair=null;
-function drawSMC(){
- var S=SM;if(!S)return;
- var cv=$("ac"),d=Math.min(2,window.devicePixelRatio||1),w=cv.clientWidth,h=cv.clientHeight;
- if(!w||!h)return;
- cv.width=Math.round(w*d);cv.height=Math.round(h*d);
- var x=cv.getContext("2d");x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,w,h);
- var all=S.c,N=all.length,vis=Math.max(20,Math.min(VW.n,N));VW.n=vis;VW.off=Math.max(0,Math.min(VW.off,N-vis));
- var end=N-VW.off,start=end-vis,c=all.slice(start,end),n=c.length;
- var L=12,R=82,T=24,VB=66,TB=28,B=VB+TB,plotW=w-L-R,plotH=h-T-B,cw=plotW/n;
- if(plotH<80)return;
- var up="#24d69a",dn="#ff657a",grid="#202b35",muted="#82909d",text="#dce5ed",gold="#e7b638";
- var vals=[];c.forEach(function(k){vals.push(k[1],k[2])});
- var closes=c.map(function(k){return k[3]}),e20=emaSeries(closes,20),e50=emaSeries(closes,50);
- if($("tgE20").checked)e20.forEach(function(v){if(v!=null)vals.push(v)});
- if($("tgE50").checked)e50.forEach(function(v){if(v!=null)vals.push(v)});
- S.lines.forEach(function(l){vals.push(l[0])});getUserLevels(S.a).forEach(function(l){vals.push(l.price)});
- var max=Math.max.apply(null,vals),min=Math.min.apply(null,vals),pad=(max-min)*.075||Math.abs(max)*.002||1;max+=pad;min-=pad;
- function Y(v){return T+(max-v)/(max-min)*plotH}
- function X(i){return L+i*cw+cw/2}
- x.fillStyle="#080d12";x.fillRect(0,0,w,h);
- // chart grid and right price scale
- x.font="11px ui-monospace, SFMono-Regular, Menlo, monospace";x.textBaseline="middle";
- for(var g=0;g<=5;g++){var yy=T+plotH*g/5,price=max-(max-min)*g/5;
-  x.strokeStyle=grid;x.lineWidth=1;x.beginPath();x.moveTo(L,yy);x.lineTo(w-R+3,yy);x.stroke();
-  x.fillStyle=muted;x.textAlign="left";x.fillText(fmt(S.a,price),w-R+10,yy)}
- for(var v=0;v<=6;v++){var xx=L+plotW*v/6;x.strokeStyle="#17212a";x.setLineDash([2,5]);x.beginPath();x.moveTo(xx,T);x.lineTo(xx,T+plotH);x.stroke();x.setLineDash([])}
- // SMC zones
- var tg={FVG:$("tgF").checked,OB:$("tgO").checked,IMB:$("tgI").checked};
- S.an.fvg.concat(S.an.ob,S.an.imb).forEach(function(z){
-  if(!tg[z.k]||z.hi<min||z.lo>max||z.i>=end)return;
-  var x0=L+Math.max(0,z.i-start)*cw,y0=Y(Math.min(z.hi,max)),y1=Y(Math.max(z.lo,min)),col=zcol(z);
-  x.fillStyle=col;x.globalAlpha=z.k==="OB"?.16:.10;x.fillRect(x0,y0,Math.max(0,w-R-x0),Math.max(2,y1-y0));x.globalAlpha=.85;
-  x.strokeStyle=col;x.setLineDash(z.k==="IMB"?[4,4]:[]);x.strokeRect(x0,y0,Math.max(0,w-R-x0),Math.max(2,y1-y0));x.setLineDash([]);
-  x.fillStyle=col;x.font="bold 10px system-ui";x.fillText(z.k+(z.t==="b"?" ↑":" ↓"),x0+5,y0+12);x.globalAlpha=1;
- });
- // candle wicks and bodies
- c.forEach(function(k,i){var cx=X(i),bull=k[3]>=k[0],col=bull?up:dn,bodyTop=Y(Math.max(k[0],k[3])),bodyBot=Y(Math.min(k[0],k[3]));
-  x.strokeStyle=col;x.lineWidth=Math.max(1,Math.min(1.6,cw*.16));x.beginPath();x.moveTo(cx,Y(k[1]));x.lineTo(cx,Y(k[2]));x.stroke();
-  x.fillStyle=col;var bw=Math.max(2,Math.min(13,cw*.68));x.fillRect(cx-bw/2,bodyTop,bw,Math.max(1.5,bodyBot-bodyTop));
- });
- // EMA lines
- function ma(series,color){x.beginPath();x.strokeStyle=color;x.lineWidth=1.8;var begun=false;series.forEach(function(v,i){if(v==null)return;var xx=X(i),yy=Y(v);if(!begun){x.moveTo(xx,yy);begun=true}else x.lineTo(xx,yy)});if(begun)x.stroke()}
- if($("tgE20").checked)ma(e20,gold);if($("tgE50").checked)ma(e50,"#46b9d4");
- // support resistance and analysis levels
- getUserLevels(S.a).forEach(function(l){var yy=Y(l.price);x.strokeStyle=l.type==="Support"?up:dn;x.setLineDash([5,4]);x.beginPath();x.moveTo(L,yy);x.lineTo(w-R,yy);x.stroke();x.setLineDash([])});
- S.lines.forEach(function(l){var yy=Y(l[0]);x.strokeStyle=l[2];x.setLineDash([6,4]);x.beginPath();x.moveTo(L,yy);x.lineTo(w-R,yy);x.stroke();x.setLineDash([])});
- // current price guide
- var last=c[c.length-1][3],ly=Y(last);x.strokeStyle="#e6edf3";x.globalAlpha=.5;x.setLineDash([3,4]);x.beginPath();x.moveTo(L,ly);x.lineTo(w-R,ly);x.stroke();x.setLineDash([]);x.globalAlpha=1;
- x.fillStyle=up;x.fillRect(w-R+5,ly-11,R-10,22);x.fillStyle="#06140e";x.font="bold 11px ui-monospace,monospace";x.fillText(fmt(S.a,last),w-R+10,ly);
- // user drawings
- chartDrawings.filter(function(z){return z.key===S.key}).concat(chartDraft&&chartDraft.key===S.key?[chartDraft]:[]).forEach(function(z){
-  var x1=z.x1*w,y1=z.y1*h,x2=z.x2*w,y2=z.y2*h;x.save();x.strokeStyle="#f5c542";x.fillStyle="rgba(245,197,66,.10)";x.lineWidth=1.8;x.setLineDash([6,4]);x.beginPath();
-  if(z.type==="hline"){x.moveTo(L,y1);x.lineTo(w-R,y1)}else if(z.type==="vline"){x.moveTo(x1,T);x.lineTo(x1,T+plotH)}else if(z.type==="trend"){x.moveTo(x1,y1);x.lineTo(x2,y2)}else if(z.type==="rect"){x.rect(Math.min(x1,x2),Math.min(y1,y2),Math.abs(x2-x1),Math.abs(y2-y1));x.fill()}x.stroke();x.restore()
- });
- // volume bars and time axis
- var vmax=Math.max.apply(null,c.map(function(k){return k.volume||0}))||1;
- x.fillStyle="#101820";x.fillRect(L,T+plotH+10,plotW,VB-18);
- c.forEach(function(k,i){var bh=(k.volume||0)/vmax*(VB-25),bull=k[3]>=k[0];x.fillStyle=bull?"rgba(36,214,154,.48)":"rgba(255,101,122,.48)";x.fillRect(X(i)-Math.max(1,cw*.28),T+plotH+VB-10-bh,Math.max(2,cw*.56),bh)});
- x.strokeStyle=grid;x.beginPath();x.moveTo(L,T+plotH+VB-8);x.lineTo(w-R,T+plotH+VB-8);x.stroke();
- x.font="10px ui-monospace,monospace";x.fillStyle=muted;x.textAlign="center";
- for(var q=0;q<5;q++){var ix=Math.min(n-1,Math.round(q*(n-1)/4)),k=c[ix],date=k.time?new Date(k.time):null,label=date?date.toLocaleString("fr-FR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}):"Bougie "+(start+ix+1);x.fillText(label,L+ix*cw+cw/2,T+plotH+VB+12)}
- // crosshair and OHLC tooltip
- if(chartCrosshair&&chartCrosshair.x>=L&&chartCrosshair.x<=w-R&&chartCrosshair.y>=T&&chartCrosshair.y<=T+plotH){
-  var ci=Math.max(0,Math.min(n-1,Math.floor((chartCrosshair.x-L)/cw))),ck=c[ci],cx=X(ci),cy=chartCrosshair.y;
-  x.strokeStyle="#a9b6c2";x.setLineDash([3,4]);x.beginPath();x.moveTo(cx,T);x.lineTo(cx,T+plotH);x.moveTo(L,cy);x.lineTo(w-R,cy);x.stroke();x.setLineDash([]);
-  x.fillStyle="#dce5ed";x.beginPath();x.arc(cx,cy,3,0,Math.PI*2);x.fill();
-  x.fillStyle="#17232d";x.fillRect(L+5,T+4,Math.min(330,plotW-10),22);x.fillStyle=text;x.textAlign="left";x.font="10px ui-monospace,monospace";x.fillText("O "+fmt(S.a,ck[0])+"  H "+fmt(S.a,ck[1])+"  L "+fmt(S.a,ck[2])+"  C "+fmt(S.a,ck[3]),L+12,T+15);
- }
-}
-async function render(){setChartFull(true);
+function drawSMC(){var S=SM;if(!S)return;var cv=$("ac"),d=window.devicePixelRatio||1,w=cv.clientWidth,h=cv.clientHeight;if(!w)return;cv.width=w*d;cv.height=h*d;var x=cv.getContext("2d");x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,w,h);
+  var all=S.c,N=all.length,vis=Math.max(15,Math.min(VW.n,N));VW.n=vis;VW.off=Math.max(0,Math.min(VW.off,N-vis));var end=N-VW.off,off=end-vis,c=all.slice(off,end),n=c.length,R=84,L=6,T=14,B=14,cw=(w-L-R)/n,up=css("--up"),dn=css("--dn"),bd=css("--bd"),mu=css("--mu"),a=S.a,vals=[];
+  c.forEach(function(k){vals.push(k[1],k[2])});var e20=emaSeries(c.map(function(k){return k[3]}),20),e50=emaSeries(c.map(function(k){return k[3]}),50);if($("tgE20").checked)e20.forEach(function(v){if(v!=null)vals.push(v)});if($("tgE50").checked)e50.forEach(function(v){if(v!=null)vals.push(v)});S.lines.forEach(function(l){vals.push(l[0])});var userLv=getUserLevels(S.a);userLv.forEach(function(l){vals.push(l.price)});
+  var mx=Math.max.apply(null,vals),mn=Math.min.apply(null,vals),pd=(mx-mn)*.05;if(!pd)pd=Math.abs(mx)*.001||1;mx+=pd;mn-=pd;function Y(v){return T+(mx-v)/(mx-mn)*(h-T-B)}
+  x.lineWidth=1;x.font="600 10px ui-monospace,Menlo,monospace";
+  for(var g=0;g<=5;g++){var gy=T+g*(h-T-B)/5;x.strokeStyle=bd;x.beginPath();x.moveTo(L,gy);x.lineTo(w-R,gy);x.stroke();x.fillStyle=mu;x.fillText(fmt(a,mx-(mx-mn)*g/5),w-R+5,gy+3)}
+  var tg={FVG:$("tgF").checked,OB:$("tgO").checked,IMB:$("tgI").checked};
+  S.an.fvg.concat(S.an.ob,S.an.imb).forEach(function(z){if(!tg[z.k]||z.hi<mn||z.lo>mx||z.i>=end)return;var x0=L+Math.max(0,z.i-off)*cw,y0=Y(Math.min(z.hi,mx)),y1=Y(Math.max(z.lo,mn)),col=zcol(z);
+    x.globalAlpha=z.k==="OB"?.2:.15;x.fillStyle=col;x.fillRect(x0,y0,w-R-x0,Math.max(2,y1-y0));x.globalAlpha=.9;x.strokeStyle=col;x.setLineDash(z.k==="IMB"?[4,3]:[]);x.strokeRect(x0,y0,w-R-x0,Math.max(2,y1-y0));x.setLineDash([]);
+    x.globalAlpha=1;x.fillStyle=col;x.fillText(z.k+(z.t==="b"?" ↑":" ↓"),x0+4,y0+11)});
+  x.globalAlpha=1;
+  c.forEach(function(k,i){var u=k[3]>=k[0],col=u?up:dn,cx=L+i*cw+cw/2;x.strokeStyle=col;x.fillStyle=col;x.beginPath();x.moveTo(cx,Y(k[1]));x.lineTo(cx,Y(k[2]));x.stroke();x.fillRect(cx-cw*.34,Y(Math.max(k[0],k[3])),cw*.68,Math.max(1,Math.abs(Y(k[0])-Y(k[3]))))});
+  function plotMA(series,color){x.strokeStyle=color;x.lineWidth=1.5;x.beginPath();var started=false;series.forEach(function(v,i){if(v==null)return;var px=L+i*cw+cw/2,py=Y(v);if(!started){x.moveTo(px,py);started=true}else x.lineTo(px,py)});if(started)x.stroke()}
+  if($("tgE20").checked)plotMA(e20,"#eab308");if($("tgE50").checked)plotMA(e50,"#06b6d4");userLv.forEach(function(l){var yy=Y(l.price);x.strokeStyle=l.type==="Support"?"#16a34a":"#dc6b6b";x.fillStyle=x.strokeStyle;x.setLineDash([3,4]);x.beginPath();x.moveTo(L,yy);x.lineTo(w-R,yy);x.stroke();x.setLineDash([]);x.fillText(l.type+" "+fmt(S.a,l.price),L+4,yy-4)});
+  S.lines.forEach(function(l){var yy=Y(l[0]);x.strokeStyle=l[2];x.fillStyle=l[2];x.setLineDash([5,4]);x.beginPath();x.moveTo(L,yy);x.lineTo(w-R,yy);x.stroke();x.setLineDash([]);x.fillText(l[1]+" "+fmt(a,l[0]),w-R+5,yy+3)})}
+async function render(){
   tfs();var a=$("as").value,my=++rid,c;iaReset();
   $("tl").textContent=tf+" · chargement…";
   if(!SYM[a]){if(my===rid){$("tl").textContent="Marché non pris en charge : aucune donnée fiable disponible pour "+a+".";$("lay").style.display="none";$("lim").style.display="none";$("iaO").textContent="L’analyse IA est désactivée pour le moment."}return}
@@ -1240,29 +774,18 @@ async function render(){setChartFull(true);
   var zs=an.fvg.concat(an.ob,an.imb).sort(function(p,q){return q.i-p.i}).slice(0,8);
   $("zl").innerHTML=zs.length?zs.map(function(z){return'<div class="zr"><i style="background:'+zcol(z)+'"></i><b>'+(z.k==="IMB"?"Imbalance":z.k)+" "+(z.t==="b"?"haussier":"baissier")+'</b><span class="mono">'+fmt(a,z.lo)+" – "+fmt(a,z.hi)+'</span></div>'}).join(""):'<div class="nt">Aucune zone non comblée sur cette période.</div>'}
 
-var chartFull=false;
-function setChartFull(v){chartFull=!!v;document.body.classList.toggle("lumo-chart-full",chartFull);$("chartExpand").textContent=chartFull?"⤢":"⛶";$("chartExpand").setAttribute("aria-label",chartFull?"Quitter le plein écran":"Plein écran");$("chartExpand").title=chartFull?"Quitter le plein écran":"Agrandir le graphique";if(typeof drawSMC==="function")setTimeout(drawSMC,80)}
-$("chartExpand").onclick=function(){setChartFull(!chartFull)};
-document.addEventListener("keydown",function(e){if(e.key==="Escape"&&chartFull)setChartFull(false)});
-window.addEventListener("resize",function(){if(chartFull&&typeof drawSMC==="function")setTimeout(drawSMC,80)});
-var chartDrawings=[];try{chartDrawings=JSON.parse(localStorage.getItem("lumo_chart_drawings")||"[]")}catch(e){chartDrawings=[]}
-var chartTool="cursor",chartDraft=null;
-function saveChartDrawings(){try{localStorage.setItem("lumo_chart_drawings",JSON.stringify(chartDrawings))}catch(e){}}
-function chartSetTool(t){chartTool=t;document.querySelectorAll(".ct-tool").forEach(function(b){b.classList.toggle("on",b.dataset.draw===t)});$("ac").style.cursor=t==="cursor"?"grab":"crosshair"}
-document.querySelectorAll(".ct-tool").forEach(function(b){b.onclick=function(){chartSetTool(b.dataset.draw)}});
-$("ctDock").onclick=function(){var el=$("chartTools"),v=el.dataset.dock==="horizontal"?"vertical":"horizontal";el.dataset.dock=v;$("ctDock").textContent=v==="horizontal"?"↕":"↔"};
-$("ctClear").onclick=function(){if(!SM)return;chartDrawings=chartDrawings.filter(function(z){return z.key!==SM.key});saveChartDrawings();drawSMC();toast("Dessins effacés pour ce graphique.")};
-(function(){var cv=$("ac"),pts={},pd=0,sx=0,so=0,sn=0,drag=false;
- function cwNow(){return Math.max(2,(cv.clientWidth-90)/Math.max(15,VW.n))}
- function pos(e){var r=cv.getBoundingClientRect();return{x:Math.max(0,Math.min(1,(e.clientX-r.left)/r.width)),y:Math.max(0,Math.min(1,(e.clientY-r.top)/r.height))}}
- cv.addEventListener("pointerdown",function(e){if(chartTool!=="cursor"&&SM){e.preventDefault();var p=pos(e);if(chartTool==="hline"||chartTool==="vline"){chartDrawings.push({key:SM.key,type:chartTool,x1:p.x,y1:p.y,x2:p.x,y2:p.y});saveChartDrawings();drawSMC()}else{chartDraft={key:SM.key,type:chartTool,x1:p.x,y1:p.y,x2:p.x,y2:p.y};drag=true;try{cv.setPointerCapture(e.pointerId)}catch(x){}drawSMC()}return}
- try{cv.setPointerCapture(e.pointerId)}catch(x){}pts[e.pointerId]=e;var ids=Object.keys(pts);if(ids.length===1){sx=e.clientX;so=VW.off}else if(ids.length===2){var a=pts[ids[0]],b=pts[ids[1]];pd=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY);sn=VW.n}});
- cv.addEventListener("pointermove",function(e){if(chartDraft&&drag){var p=pos(e);chartDraft.x2=p.x;chartDraft.y2=p.y;drawSMC();return}if(!pts[e.pointerId])return;pts[e.pointerId]=e;var ids=Object.keys(pts);if(ids.length===1){VW.off=so+Math.round((e.clientX-sx)/cwNow());drawSMC()}else if(ids.length===2&&pd>0){var a=pts[ids[0]],b=pts[ids[1]],d=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)||1;VW.n=Math.round(sn*pd/d);drawSMC()}});
- cv.addEventListener("pointermove",function(e){if(chartTool!=="cursor"||drag||Object.keys(pts).length)return;var r=cv.getBoundingClientRect();chartCrosshair={x:e.clientX-r.left,y:e.clientY-r.top};drawSMC()});
- cv.addEventListener("pointerleave",function(){chartCrosshair=null;drawSMC()});
- ["pointerup","pointercancel"].forEach(function(ev){cv.addEventListener(ev,function(e){if(chartDraft&&drag){drag=false;chartDrawings.push(chartDraft);chartDraft=null;saveChartDrawings();drawSMC();return}delete pts[e.pointerId];var ids=Object.keys(pts);if(ids.length===1){var p=pts[ids[0]];sx=p.clientX;so=VW.off}})});
- cv.addEventListener("wheel",function(e){if(chartTool!=="cursor")return;e.preventDefault();VW.n=Math.round(VW.n*(e.deltaY>0?1.15:.87));drawSMC()},{passive:false});
- $("zi").onclick=function(){VW.n=Math.round(VW.n*.75);drawSMC()};$("zo").onclick=function(){VW.n=Math.round(VW.n*1.35);drawSMC()};$("zr").onclick=function(){VW.n=80;VW.off=0;drawSMC()};
+(function(){var cv=$("ac"),pts={},pd=0,sx=0,so=0,sn=0;
+  function cwNow(){return Math.max(2,(cv.clientWidth-90)/Math.max(15,VW.n))}
+  cv.addEventListener("pointerdown",function(e){try{cv.setPointerCapture(e.pointerId)}catch(x){}pts[e.pointerId]=e;var ids=Object.keys(pts);
+    if(ids.length===1){sx=e.clientX;so=VW.off}else if(ids.length===2){var a=pts[ids[0]],b=pts[ids[1]];pd=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY);sn=VW.n}});
+  cv.addEventListener("pointermove",function(e){if(!pts[e.pointerId])return;pts[e.pointerId]=e;var ids=Object.keys(pts);
+    if(ids.length===1){VW.off=so+Math.round((e.clientX-sx)/cwNow());drawSMC()}
+    else if(ids.length===2&&pd>0){var a=pts[ids[0]],b=pts[ids[1]],d=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)||1;VW.n=Math.round(sn*pd/d);drawSMC()}});
+  ["pointerup","pointercancel"].forEach(function(ev){cv.addEventListener(ev,function(e){delete pts[e.pointerId];var ids=Object.keys(pts);if(ids.length===1){var p=pts[ids[0]];sx=p.clientX;so=VW.off}})});
+  cv.addEventListener("wheel",function(e){e.preventDefault();VW.n=Math.round(VW.n*(e.deltaY>0?1.15:.87));drawSMC()},{passive:false});
+  $("zi").onclick=function(){VW.n=Math.round(VW.n*.75);drawSMC()};
+  $("zo").onclick=function(){VW.n=Math.round(VW.n*1.35);drawSMC()};
+  $("zr").onclick=function(){VW.n=80;VW.off=0;drawSMC()};
 })();
 $("as").onchange=render;$("rf").onclick=render;["tgF","tgO","tgI"].forEach(function(i){$(i).onchange=drawSMC});
 function say(id,t){$(id).textContent=t}
@@ -1345,10 +868,9 @@ $('obAsset').onchange=function(){loadOrderBook();startOrderBookStream()};$('obRe
 function route(){var h=location.hash.replace("#",""),jump=null;if(h.indexOf("outils-")===0){jump=h;h="outils"}if(V.indexOf(h)<0)h="accueil";
   V.forEach(function(v){$("v-"+v).classList.toggle("on",v===h)});document.body.classList.toggle("authpage",h==="connexion");
   document.querySelectorAll("[data-v]").forEach(function(a){a.classList.toggle("on",a.dataset.v===h||(a.dataset.v==="plus"&&PLUSV.indexOf(h)>=0)||(a.dataset.v==="analyse"&&h==="graphique"))});
-  $("v-dash").classList.remove("on");if(h!=="graphique"&&chartFull)setChartFull(false);window.scrollTo(0,0);if(jump&&$(jump)){ $(jump).scrollIntoView({behavior:"smooth",block:"start"}); }if(h==="analyse")hbOpen();if(h==="graphique")render();if(h==="outils"){loadMarketScanner();loadProTools();}else if(OB_SOCKET){try{OB_SOCKET.close()}catch(e){}}if(h==="accueil")hdraw();if(h==="favoris")favRender();if(h==="marches")mzRender();if(h==="profil")pfRender();if(h==="scanner")scInit();if(h==="glossaire")glRender();if(h==="actualites")nwOpen();if(h==="fil")filOpen();else filStop();homeSwap()}
+  $("v-dash").classList.remove("on");window.scrollTo(0,0);if(jump&&$(jump)){ $(jump).scrollIntoView({behavior:"smooth",block:"start"}); }if(h==="analyse")hbOpen();if(h==="graphique")render();if(h==="outils"){loadMarketScanner();loadProTools();}else if(OB_SOCKET){try{OB_SOCKET.close()}catch(e){}}if(h==="accueil")hdraw();if(h==="favoris")favRender();if(h==="marches")mzRender();if(h==="profil")pfRender();if(h==="cours")cRender();if(h==="scanner")scInit();if(h==="glossaire")glRender();if(h==="actualites")nwOpen();if(h==="fil")filOpen();else filStop();homeSwap()}
 window.addEventListener("hashchange",route);
 window.addEventListener("resize",function(){if($("v-graphique").classList.contains("on"))drawSMC();else if($("v-accueil").classList.contains("on"))hdraw()});
-document.documentElement.setAttribute("data-theme","dark");
 $("th").onclick=function(){var r=document.documentElement,dk=css("--bg")==="#08090b";r.setAttribute("data-theme",dk?"light":"dark");route()};
 if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("s");io.unobserve(e.target)}})},{threshold:.15});document.querySelectorAll(".rv").forEach(function(e){io.observe(e)})}else document.querySelectorAll(".rv").forEach(function(e){e.classList.add("s")});
 
@@ -1395,6 +917,32 @@ function ntCheck(){if(!NOTIF.on)return;var L=ntTargets();if(!L.length)return;
 function ntStart(){clearInterval(NT.timer);NT.base={};if(NOTIF.on){ntCheck();NT.timer=setInterval(ntCheck,30000)}ntStatus()}
 function ntStatus(){var e=$("ntM");if(!e||!$("v-profil").classList.contains("on"))return;var L=ntTargets();
   e.textContent=!NOTIF.on?"Désactivées.":(!L.length?"Ajoutez des cryptos en favoris (☆) pour les surveiller.":"Surveillance active : "+L.join(", ")+". Vous êtes prévenu à chaque variation d’environ "+NOTIF.seuil+" % (depuis le prix de départ ou la dernière notification)."+(NT.last?" Dernière vérification : "+NT.last.toLocaleTimeString("fr-FR")+".":""))+("Notification" in window&&Notification.permission==="denied"?" Les notifications du navigateur sont bloquées : vous verrez les messages dans Lumo.":"")}
+/* ===== Mini-cours ===== */
+var COURS=[];
+var LES=[
+{id:1,t:"Spot et forex : c’est quoi ?",c:["Trader, c’est acheter et vendre un actif en espérant profiter des variations de son prix. Mais le prix peut aussi baisser : on peut gagner, et on peut perdre.","Au comptant (spot) en crypto, vous achetez la crypto elle-même (BTC, ETH…) au prix du moment. Sur le forex, vous échangez des devises par paires, comme EUR/USD : le prix dit combien de dollars vaut un euro.","Lumo ne détient jamais votre argent et n’exécute aucun ordre pour vous."],q:{q:"Dans la paire EUR/USD, que mesure le prix ?",o:["La valeur d’un euro exprimée en dollars","La valeur d’un dollar exprimée en euros","Le prix de l’or"],r:0,e:"Le prix de EUR/USD est le nombre de dollars pour un euro."}},
+{id:2,t:"Lire une bougie japonaise",c:["Chaque bougie résume une période (1 minute, 1 heure, 1 jour…) avec quatre prix : l’ouverture, le plus haut, le plus bas et la clôture.","Le corps va de l’ouverture à la clôture. Les mèches montrent les extrêmes atteints. Une bougie verte clôture au-dessus de son ouverture (hausse), une rouge clôture en dessous (baisse). Une longue mèche indique que le prix a été repoussé."],svg:'<svg viewBox="0 0 270 96" style="max-width:300px;width:100%;margin-top:8px"><line x1="40" x2="40" y1="8" y2="86" stroke="var(--up)" stroke-width="2"/><rect x="29" y="28" width="22" height="36" fill="var(--up)"/><g font-size="10" fill="var(--mu)"><text x="60" y="12">Plus haut</text><text x="60" y="34">Clôture</text><text x="60" y="68">Ouverture</text><text x="60" y="88">Plus bas</text></g><line x1="220" x2="220" y1="8" y2="86" stroke="var(--dn)" stroke-width="2"/><rect x="209" y="28" width="22" height="36" fill="var(--dn)"/><text x="196" y="94" font-size="10" fill="var(--mu)">Bougie de baisse</text></svg>',q:{q:"Une bougie verte signifie que…",o:["La clôture est supérieure à l’ouverture","La clôture est inférieure à l’ouverture","Le marché est fermé"],r:0,e:"Verte : le prix a fini plus haut qu’il n’a commencé."}},
+{id:3,t:"Les timeframes",c:["La timeframe est la durée d’une bougie : 1m, 5m et 15m pour le très court terme, 1h et 4h pour le moyen terme, 1j pour la vue d’ensemble.","Les petites timeframes bougent vite et produisent beaucoup de bruit : elles sont plus risquées pour un débutant. Une bonne habitude est de regarder d’abord une grande timeframe pour voir la tendance, puis d’affiner."],q:{q:"Pour voir la tendance générale, on commence par…",o:["Une grande timeframe (4h ou 1j)","La timeframe 1 minute","Peu importe"],r:0,e:"La grande timeframe donne le contexte, la petite sert à affiner."}},
+{id:4,t:"Support et résistance",c:["Un support est une zone où le prix a souvent rebondi vers le haut. Une résistance est une zone où il a souvent buté en montant.","Ce ne sont pas des murs : ils finissent parfois par céder. Plus un niveau a été testé, plus il est surveillé par les traders."],q:{q:"Une résistance est…",o:["Une zone où le prix a souvent eu du mal à monter","Une zone où le prix rebondit toujours","Un indicateur de volume"],r:0,e:"C’est un plafond où le prix a souvent été repoussé."}},
+{id:5,t:"Entrée, stop loss et objectifs",c:["L’entrée est le prix où vous prenez position. Le stop loss est le prix où vous acceptez de sortir en perte pour limiter les dégâts. Les objectifs (TP) sont les niveaux où vous sécurisez des gains.","Cherchez un rapport risque/gain favorable, par exemple risquer 1 pour viser 2. Le stop loss se décide avant d’entrer, jamais après. Aucun plan ne garantit un résultat."],q:{q:"Quand faut-il décider de son stop loss ?",o:["Avant d’entrer dans le trade","Quand le prix va dans le mauvais sens","Jamais"],r:0,e:"Décidé à froid avant l’entrée, il évite les choix pris sous le stress."}},
+{id:6,t:"Gérer son risque",c:["Une règle courante est de ne pas risquer plus de 1 à 2 % de son capital sur un seul trade. Avec 500 $ et 1 % de risque, la perte maximale prévue est de 5 $.","La taille de la position se déduit du risque et de la distance au stop loss. N’investissez jamais l’argent dont vous avez besoin pour vivre. Formule : taille de position = montant risqué ÷ distance jusqu’au stop loss."],q:{q:"Avec 1 000 $ de capital et un risque de 1 %, la perte maximale par trade est de…",o:["10 $","100 $","1 $"],r:0,e:"1 % de 1 000 $ = 10 $."}},
+{id:7,t:"Reconnaître les arnaques",c:["Alerte rouge : des gains garantis ou « x2 en 24 h », quelqu’un qui vous demande d’envoyer de l’argent pour « le trader à votre place », des signaux payants qui promettent de ne jamais perdre, la pression pour décider vite, ou une demande de votre mot de passe ou de votre phrase secrète.","Personne de sérieux ne garantit des gains. Ne partagez jamais vos clés, votre mot de passe ni votre phrase de récupération."],q:{q:"Quelqu’un promet « x2 en 24 h garanti ». Que faire ?",o:["Se méfier : c’est un signe classique d’arnaque","Envoyer un petit montant pour tester","Investir vite avant que ce soit fini"],r:0,e:"Une promesse de gain garanti est le premier signal d’arnaque."}},
+{id:8,t:"P2P et sécurité",c:["Le P2P permet d’acheter ou de vendre de la crypto directement avec d’autres personnes, par exemple avec du mobile money. Restez dans l’application : la crypto est bloquée en garantie (escrow) jusqu’à la confirmation.","Libérez la crypto seulement quand vous voyez l’argent arriver sur votre compte, pas sur une simple capture d’écran. Méfiez-vous des paiements faits par un tiers et des demandes de continuer la discussion hors de la plateforme."],q:{q:"Quand libérer la crypto dans un échange P2P ?",o:["Seulement après avoir vérifié que l’argent est arrivé sur mon compte","Dès que l’acheteur envoie une capture d’écran","Avant le paiement, pour le rassurer"],r:0,e:"Vérifiez toujours l’argent reçu sur votre compte avant de libérer."}}];
+function cSave(){if(window.LUMO)LUMO.save({cours:COURS})}
+function cProg(){var n=COURS.length;$("cpT").textContent=n+"/"+LES.length+" leçons";$("cpB").style.width=(n/LES.length*100)+"%";$("cpH").textContent=n===LES.length?"Bravo, vous avez terminé !":""}
+function cRender(){var box=$("cL");box.innerHTML="";
+  LES.forEach(function(L,i){var d=document.createElement("details");d.className="cd les";
+    d.innerHTML='<summary><span class="ln">'+(i+1)+'</span><b>'+L.t+'</b><span class="lk">'+(COURS.indexOf(L.id)>=0?"✓":"")+'</span></summary><div class="lc">'+L.c.map(function(p){return"<p>"+p+"</p>"}).join("")+(L.svg||"")+'<div class="qz"><b>Question</b><div>'+L.q.q+'</div><div class="qo"></div><div class="qf"></div></div></div>';
+    var qo=d.querySelector(".qo");
+    L.q.o.forEach(function(o,k){var b=document.createElement("button");b.type="button";b.className="btn";b.textContent=o;
+      b.onclick=function(){var f=d.querySelector(".qf");
+        if(k===L.q.r){f.innerHTML='<span style="color:var(--up);font-weight:700">Bonne réponse !</span> '+L.q.e;
+          if(COURS.indexOf(L.id)<0){COURS.push(L.id);d.querySelector(".lk").textContent="✓";cProg();cSave()}}
+        else f.innerHTML='<span style="color:var(--dn);font-weight:700">Pas tout à fait.</span> Relisez la leçon et réessayez.'};
+      qo.appendChild(b)});
+    box.appendChild(d)});
+  cProg()}
+
 /* ===== Scanner d'arnaques ===== */
 var SC_R=[
 [/garanti|sans risque|aucun risque|risk[- ]?free|guaranteed/i,3,"Promet des gains garantis ou sans risque : c’est impossible sur les marchés."],
@@ -1455,7 +1003,7 @@ function pfRender(){var b=$("pfB"),p=window.LUMO&&LUMO.profile();
   +row("Connexion",google?"Google":"E-mail et mot de passe")
   +row("Formule",PLAN==="gratuit"?"Essai gratuit":"Abonnement "+esc(PLAN))
   +row("Analyses aujourd’hui",usage)
-  +row("Favoris",FAV.length)+row("Notifications",NOTIF.on?"Activées ("+NOTIF.seuil+" %)":"Désactivées")
+  +row("Favoris",FAV.length)+row("Notifications",NOTIF.on?"Activées ("+NOTIF.seuil+" %)":"Désactivées")+row("Mini-cours terminés",COURS.length+" / "+LES.length)
   +row("Compte créé le",d(p.created))+row("Dernière connexion",d(p.last))+'</div>'
   +'<div class="cd" style="margin-top:14px;padding:16px"><div style="font-weight:700;margin-bottom:4px">Abonnement</div><div style="font-size:13px;color:var(--mu);margin-bottom:12px">Formule actuelle : <b style="color:var(--tx)">'+(PLAN==="gratuit"?"Essai gratuit (2 analyses par jour)":esc(PLAN))+'</b>. Tarifs indicatifs, selon le pays.</div><div class="pl" style="margin-top:0">'
   +'<div class="pc"><h3>Semaine</h3><div class="pr mono">1 000 <small>F CFA</small></div><ul><li>Toutes les timeframes</li><li>Analyses illimitées</li></ul><button class="btn" type="button" data-pay>Choisir</button></div>'
@@ -1551,7 +1099,7 @@ function dsBriefPoints(){var P=DS.px,pts=[],now=new Date();
 function dsBriefText(){var pts=dsBriefPoints();if(!pts)return"";return"Lumo · L’essentiel du jour ("+new Date().toLocaleDateString("fr-FR",{day:"numeric",month:"long"})+")\n\n"+pts.map(function(p,i){return(i+1)+". "+p.h+" — "+p.t}).join("\n")}
 function dsShare(){var t=dsBriefText();if(!t)return;if(navigator.share)navigator.share({text:t}).catch(function(){});else if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){toast("Résumé copié")});else toast("Partage non disponible sur ce navigateur.")}
 var DS_R={
- quick:function(){return'<div class="qa">'+[["Analyser","#analyse","M4 18l5-6 4 3 7-9M16 6h4v4"],["Favoris","#favoris","M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"],["Journal","#outils-journal","M4 4h16v16H4zM8 8h8M8 12h8M8 16h5"],["Scanner","#scanner","M11 4a7 7 0 100 14 7 7 0 000-14zM20 20l-4-4"],["Sessions","#marches","M12 7v5l3 2M12 3a9 9 0 100 18 9 9 0 000-18z"],["Communauté","#fil","M17 20v-2a4 4 0 00-4-4H7a4 4 0 00-4 4v2M10 10a4 4 0 100-8 4 4 0 000 8zM21 20v-2a4 4 0 00-3-3.9M16 2.1a4 4 0 010 7.8"]].map(function(x){return'<a href="'+x[1]+'"><i><svg viewBox="0 0 24 24"><path d="'+x[2]+'"/></svg></i>'+x[0]+'</a>'}).join("")+'</div>'},
+ quick:function(){return'<div class="qa">'+[["Analyser","#analyse","M4 18l5-6 4 3 7-9M16 6h4v4"],["Favoris","#favoris","M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"],["Cours","#cours","M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2zM4 19a2 2 0 012-2h13"],["Scanner","#scanner","M11 4a7 7 0 100 14 7 7 0 000-14zM20 20l-4-4"],["Sessions","#marches","M12 7v5l3 2M12 3a9 9 0 100 18 9 9 0 000-18z"],["Communauté","#fil","M17 20v-2a4 4 0 00-4-4H7a4 4 0 00-4 4v2M10 10a4 4 0 100-8 4 4 0 000 8zM21 20v-2a4 4 0 00-3-3.9M16 2.1a4 4 0 010 7.8"]].map(function(x){return'<a href="'+x[1]+'"><i><svg viewBox="0 0 24 24"><path d="'+x[2]+'"/></svg></i>'+x[0]+'</a>'}).join("")+'</div>'},
  pulse:function(){return'<div class="pulse">'+DS_PULSE[DS.m].map(function(a){var o=DS.px[a],up=!o||o.c>=0;
    return'<a class="pcard" data-a="'+a+'"><div class="pc1"><b>'+a+'</b><span>'+esc(dsNameOf(a))+'</span></div><div class="pc2 mono">'+(o?nf(o.p):"…")+'</div><div class="pc3 mono" style="color:'+(o?col(o.c):"var(--mu)")+'">'+(o?pc(o.c):"&nbsp;")+'</div>'+dsSpark(DS.spk[a],up)+'</a>'}).join("")+'</div>'},
  brief:function(){var pts=dsBriefPoints();if(!pts)return'<div class="spk sk" style="height:120px"></div>';
@@ -1567,7 +1115,9 @@ var DS_R={
    return'<div class="mvt">Hausses</div>'+L.slice(0,3).map(row).join("")+'<div class="mvt" style="margin-top:12px">Baisses</div>'+L.slice(-3).reverse().map(row).join("")},
  sent:function(){if(!DS.fg)return"";return'<div class="fgn mono">'+DS.fg.v+'</div><div style="font-weight:700">'+DS.fg.l+'</div><div class="fgb"><i style="left:'+DS.fg.v+'%"></i></div><div class="fgl"><span>Peur extrême</span><span>Avidité extrême</span></div>'},
  sess:function(){var now=new Date();return'<div class="ss">'+MZ.map(function(s){var o=mzOpen(s,now),nx=mzNext(s,now);return'<a href="#marches" class="sc"><b>'+s.n+'</b><span class="tag '+(o?"up":"dn")+'">'+(o?"Ouvert":"Fermé")+'</span><small>'+(nx?(o?"ferme dans ":"ouvre dans ")+dur(nx.ms):"")+'</small></a>'}).join("")+'</div>'},
- act:function(){return '<div class="ac3"><a href="#profil"><small>Analyses du jour</small><b class="mono">'+(PLAN!=="gratuit"?"Illimitées":(USE?USE.c.length:0)+" / "+FREE)+'</b></a><a href="#profil"><small>Notifications</small><b class="mono">'+(NOTIF.on?NOTIF.seuil+" %":"Off")+'</b></a></div>'}};
+ act:function(){var nx=LES.filter(function(l){return COURS.indexOf(l.id)<0})[0];
+   return'<div class="ac3"><a href="#profil"><small>Analyses du jour</small><b class="mono">'+(PLAN!=="gratuit"?"Illimitées":(USE?USE.c.length:0)+" / "+FREE)+'</b></a><a href="#cours"><small>Mini-cours</small><b class="mono">'+COURS.length+" / "+LES.length+'</b></a><a href="#profil"><small>Notifications</small><b class="mono">'+(NOTIF.on?NOTIF.seuil+" %":"Off")+'</b></a></div>'
+   +(nx?'<a class="btn" href="#cours" style="margin-top:12px;display:inline-flex">Continuer : '+esc(nx.t)+' →</a>':'<div class="nt" style="padding:12px 0 0;border:0">Bravo, tous les cours sont terminés.</div>')}};
 function dsRender(){var B=$("dsB");if(!B)return;
   $("dsHi").textContent=(new Date().getHours()<18?"Bonjour":"Bonsoir")+(dsUser()?", "+dsUser():"");
   $("dsDt").textContent=new Date().toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"});
@@ -1685,7 +1235,7 @@ var FAV=[];
 function usd(v){return v.toLocaleString("fr-FR",{maximumFractionDigits:2})+" $"}
 function pc(v){return(v>=0?"+":"−")+Math.abs(v).toFixed(2).replace(".",",")+" %"}
 function col(v){return"var(--"+(v>=0?"up":"dn")+")"}
-window.onLumoUser=function(d){if(!d)filStop();var D=(d&&d.dash)||{};if(D.order){DS.order=D.order.filter(function(k){return DS_NAMES[k]}).concat(Object.keys(DS_NAMES).filter(function(k){return D.order.indexOf(k)<0}))}DS.hide=D.hide||[];[["brief","pulse"],["news","brief"]].forEach(function(p){if(D.order&&D.order.indexOf(p[0])<0){var i=DS.order.indexOf(p[0]);if(i>=0){DS.order.splice(i,1);DS.order.splice(DS.order.indexOf(p[1])+1,0,p[0])}}});if(D.m)DS.m=D.m==="forex"?"forex":"spot";FAV=d&&Array.isArray(d.favoris)?d.favoris.filter(function(a){return typeof a==="string"}).slice(0,100):[];NOTIF=Object.assign({on:false,seuil:1,cible:"favoris"},(d&&d.notif)||{});ntStart();PLAN="gratuit";USE=d&&d.usage&&Array.isArray(d.usage.c)?{d:String(d.usage.d||""),c:d.usage.c.filter(function(a){return typeof a==="string"}).slice(0,FREE)}:{d:today(),c:[]};if(USE&&USE.d!==today())USE={d:today(),c:[]};qtUpdate();favBtn();var h=location.hash.replace("#","");if(h==="graphique")render();if(h==="analyse")hbRender();if(h==="favoris")favRender();if(h==="profil")pfRender();homeSwap()};
+window.onLumoUser=function(d){if(!d)filStop();var D=(d&&d.dash)||{};if(D.order){DS.order=D.order.filter(function(k){return DS_NAMES[k]}).concat(Object.keys(DS_NAMES).filter(function(k){return D.order.indexOf(k)<0}))}DS.hide=D.hide||[];[["brief","pulse"],["news","brief"]].forEach(function(p){if(D.order&&D.order.indexOf(p[0])<0){var i=DS.order.indexOf(p[0]);if(i>=0){DS.order.splice(i,1);DS.order.splice(DS.order.indexOf(p[1])+1,0,p[0])}}});if(D.m)DS.m=D.m==="forex"?"forex":"spot";FAV=d&&Array.isArray(d.favoris)?d.favoris.filter(function(a){return typeof a==="string"}).slice(0,100):[];NOTIF=Object.assign({on:false,seuil:1,cible:"favoris"},(d&&d.notif)||{});ntStart();COURS=d&&Array.isArray(d.cours)?d.cours.filter(function(a){return LES.some(function(l){return l.id===a})}):[];PLAN="gratuit";USE=d&&d.usage&&Array.isArray(d.usage.c)?{d:String(d.usage.d||""),c:d.usage.c.filter(function(a){return typeof a==="string"}).slice(0,FREE)}:{d:today(),c:[]};if(USE&&USE.d!==today())USE={d:today(),c:[]};qtUpdate();favBtn();var h=location.hash.replace("#","");if(h==="graphique")render();if(h==="analyse")hbRender();if(h==="favoris")favRender();if(h==="cours")cRender();if(h==="profil")pfRender();homeSwap()};
 function favBtn(){var a=$("as").value,on=FAV.indexOf(a)>=0;$("fv").textContent=on?"★ Retirer des favoris":"☆ Ajouter aux favoris";$("fs").textContent=on?"★":"☆";$("fs").style.color=on?"#f5b301":""}
 function favToggle(a){var i=FAV.indexOf(a);if(i>=0)FAV.splice(i,1);else FAV.push(a);favBtn();if(window.LUMO)LUMO.save({favoris:FAV}).then(function(ok){if(!ok)toast("Favori non enregistré : vérifiez la connexion.")});return i<0}
 $("fv").onclick=$("fs").onclick=function(){var a=$("as").value,add=favToggle(a);say("ts",add?a+" ajouté aux favoris.":a+" retiré des favoris.")};
